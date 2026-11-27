@@ -1,5 +1,29 @@
 [
   {
+    "company_name": "Namma Yatri's",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$4.4M",
+    "amount_usd": 4400000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-27",
+    "lead_investor": "Juspay",
+    "investors": [
+      "Juspay",
+      "Narayana Hrudayalaya Limited. Follow Us",
+      "Narayana Hrudayalaya Limited. In March"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
+      "https://entrackr.com/fintrackr/namma-yatris-revenue-grows-89-to-rs-375-cr-in-fy26-losses-narrow-15-12842953"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Green Aero",
     "sector": "",
     "sector_raw": null,
@@ -175,28 +199,6 @@
     "city": ""
   },
   {
-    "company_name": "Shadowfax",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series C",
-    "stage_raw": "series_c",
-    "amount": "$2.5M",
-    "amount_usd": 2500000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-24",
-    "lead_investor": "Mubadala",
-    "investors": [
-      "Mubadala",
-      "VNV Global"
-    ],
-    "sources": [
-      "https://entrackr.com/news/shadowfax-to-acquire-wefast-india-assets-borzo-ip-for-rs-233-cr-12838574"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Enterprise data security startup Matters.AI",
     "sector": "",
     "sector_raw": null,
@@ -255,27 +257,6 @@
     ],
     "sources": [
       "https://yourstory.com/2026/11/spacetech-firm-satsure-raises-rs-60-cr-from-antariksh-fund"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "InPrime Finserv",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "₹101 Cr ($12.2M)",
-    "amount_usd": 12168674.7,
-    "currency": "INR",
-    "announced_on": "2026-11-19",
-    "lead_investor": "FMO",
-    "investors": [
-      "FMO"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/11/inprime-finserv-raises-rs-101-cr-in-series-b-round-led-by-fmo"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -347,6 +328,44 @@
     "city": ""
   },
   {
+    "company_name": "FirstCry-backed Swara Baby Products",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹800 Cr ($96.4M)",
+    "amount_usd": 96385542.17,
+    "currency": "INR",
+    "announced_on": "2026-11-27",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/firstcry-backed-swara-baby-products-fixes-rs-105-111-price-band-for-rs-800-cr-ipo-12844862"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Decoding: Henfruit",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$15M",
+    "amount_usd": 15000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-27",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/exclusive/decoding-henfruit-founder-retains-5808-stake-after-15-mn-series-a-12844932"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "XEBO.ai",
     "sector": "",
     "sector_raw": null,
@@ -366,19 +385,19 @@
     "city": ""
   },
   {
-    "company_name": "Aeravti Ventures",
+    "company_name": "Norwest Venture Partners",
     "sector": "",
     "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "₹300 Cr ($36.1M)",
-    "amount_usd": 36144578.31,
-    "currency": "INR",
-    "announced_on": "2026-11-25",
+    "stage": "Bridge",
+    "stage_raw": "bridge",
+    "amount": "$1.4B",
+    "amount_usd": 1350000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-26",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/snippets/aeravti-ventures-launches-rs-300-cr-fund-ii-secures-over-50-commitments-at-first-close-12839670"
+      "https://entrackr.com/news/norwest-venture-partners-sells-215-stake-in-amagi-for-rs-262-cr-through-block-deal-12844123"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -398,27 +417,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/snippets/lakshya-aerotech-raises-rs-25-cr-seed-round-from-samkhyaa-group-promoter-12840370"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Swish",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$78M",
-    "amount_usd": 78000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-24",
-    "lead_investor": "Bertelsmann India Investments",
-    "investors": [
-      "Bertelsmann India Investments"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/swish-spends-rs-145-cr-to-generate-rs-48-cr-revenue-in-fy26-12837362"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -446,19 +444,38 @@
     "city": ""
   },
   {
-    "company_name": "Namma Yatri's",
+    "company_name": "Foxtale’s",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹38 Cr ($4.5M)",
-    "amount_usd": 4518072.29,
+    "amount": "₹66 Cr ($8M)",
+    "amount_usd": 7951807.23,
     "currency": "INR",
+    "announced_on": "2026-11-27",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/foxtales-income-nearly-doubles-to-rs-400-cr-in-fy26-losses-narrow-10-12844924"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Capri Global",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$30M",
+    "amount_usd": 30000000.0,
+    "currency": "USD",
     "announced_on": "2026-11-26",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/fintrackr/namma-yatris-revenue-grows-89-to-rs-375-cr-in-fy26-losses-narrow-15-12842953"
+      "https://yourstory.com/2026/11/capri-global-raises-30-million-in-bonds-from-blueorchard-microfinance"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -484,25 +501,6 @@
     "city": ""
   },
   {
-    "company_name": "Prosus’ India",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$5.7B",
-    "amount_usd": 5700000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-25",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/prosus-india-ecosystem-crosses-500-mn-users-payu-turns-profitable-in-h1-fy27-12839813"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Libas’",
     "sector": "",
     "sector_raw": null,
@@ -516,25 +514,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/fintrackr/libas-revenue-grows-19-to-rs-726-cr-in-fy26-losses-narrow-marginally-12840277"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Hospitality brand Bloom",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$75M",
-    "amount_usd": 75000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-24",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/hospitality-brand-bloom-raises-75-mn-in-funding-round-led-by-kedaara-capital-12838049"
     ],
     "confidence": 0.6,
     "summary": "",
