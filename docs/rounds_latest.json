@@ -134,27 +134,6 @@
     "city": ""
   },
   {
-    "company_name": "Exclusive: Univest",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$8M",
-    "amount_usd": 8000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-25",
-    "lead_investor": "Bertelsmann India. In June",
-    "investors": [
-      "Bertelsmann India. In June"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-univest-to-raise-rs-75-cr-at-rs-1500-cr-valuation-12840305"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Orthopaedic healthcare startup OSSO",
     "sector": "",
     "sector_raw": null,
@@ -324,6 +303,25 @@
       "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-02-nov-07-12791269"
     ],
     "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Exclusive: Battery Smart",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "$440M",
+    "amount_usd": 440000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-29",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986"
+    ],
+    "confidence": 0.8,
     "summary": "",
     "city": ""
   },
