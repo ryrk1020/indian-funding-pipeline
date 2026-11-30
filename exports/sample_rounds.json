@@ -1,5 +1,72 @@
 [
   {
+    "company_name": "Astrobase Space Technologies",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$75M",
+    "amount_usd": 75000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-30",
+    "lead_investor": "Peak XV Partners. Follow Us",
+    "investors": [
+      "Peak XV Partners. Follow Us",
+      "Peak XV Partners. The"
+    ],
+    "sources": [
+      "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460",
+      "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Ripik.ai",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$14M",
+    "amount_usd": 14000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-30",
+    "lead_investor": "Gaja Capital",
+    "investors": [
+      "Gaja Capital",
+      "Titan Capital"
+    ],
+    "sources": [
+      "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+      "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Marico",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Acquisition",
+    "stage_raw": "acquisition",
+    "amount": "$12.2M",
+    "amount_usd": 12200000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-30",
+    "lead_investor": "Vinayak Burman",
+    "investors": [
+      "Vinayak Burman"
+    ],
+    "sources": [
+      "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
@@ -56,12 +123,9 @@
     "announced_on": "2026-11-26",
     "lead_investor": "Crane Ventures",
     "investors": [
-      "Antler. The",
-      "Crane Ventures",
-      "Crane Ventures. The"
+      "Crane Ventures"
     ],
     "sources": [
-      "https://entrackr.com/snippets/green-aero-raises-14-mn-led-by-crane-ventures-12842280",
       "https://yourstory.com/2026/11/green-aero-raises-usd-14m-as-india-pushes-for-indigenous-jet-propulsion"
     ],
     "confidence": 0.85,
@@ -215,27 +279,6 @@
     ],
     "sources": [
       "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-16-nov-21-12829487"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Spacetech firm SatSure",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$100M",
-    "amount_usd": 100000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-20",
-    "lead_investor": "Temasek",
-    "investors": [
-      "Temasek"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/11/spacetech-firm-satsure-raises-rs-60-cr-from-antariksh-fund"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -461,6 +504,25 @@
     "city": ""
   },
   {
+    "company_name": "Qure.ai's",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$121M",
+    "amount_usd": 121000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-30",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/qureais-revenue-plunges-to-rs-120-cr-in-fy26-losses-jump-248x-to-rs-223-cr-12853434"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Foxtale’s",
     "sector": "",
     "sector_raw": null,
@@ -531,25 +593,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/fintrackr/libas-revenue-grows-19-to-rs-726-cr-in-fy26-losses-narrow-marginally-12840277"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "PIDG",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$11.7M",
-    "amount_usd": 11700000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-20",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/11/pidg-invests-117m-nepra-dry-waste-recycling-company"
     ],
     "confidence": 0.6,
     "summary": "",
