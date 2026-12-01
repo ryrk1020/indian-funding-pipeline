@@ -1,5 +1,135 @@
 [
   {
+    "company_name": "Ambak",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$15M",
+    "amount_usd": 15000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "Z47",
+    "investors": [
+      "Blume Ventures",
+      "Z47"
+    ],
+    "sources": [
+      "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+      "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "SoketAI",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$27M",
+    "amount_usd": 27000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "IndiaAI Mission",
+    "investors": [
+      "Finserv Intelligence",
+      "IndiaAI Mission"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Indian",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$857M",
+    "amount_usd": 857000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "GIVA",
+    "investors": [
+      "GIVA"
+    ],
+    "sources": [
+      "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Away AI",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$1.1M",
+    "amount_usd": 1100000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "IndiaQuotient. The",
+    "investors": [
+      "IndiaQuotient. The"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Navam Capital",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$3M",
+    "amount_usd": 3000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "Navam Capital",
+    "investors": [
+      "Navam Capital",
+      "Z47"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "QUA",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$40M",
+    "amount_usd": 40000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "Spotlight Strategic Partners. Spotlight Strategic Partners",
+    "investors": [
+      "Spotlight Strategic Partners. Spotlight Strategic Partners"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/qua-raises-rs-7-cr-in-seed-round-led-by-spotlight-strategic-partners-12856291"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Astrobase Space Technologies",
     "sector": "",
     "sector_raw": null,
@@ -88,30 +218,6 @@
     "city": ""
   },
   {
-    "company_name": "Namma Yatri's",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$4.4M",
-    "amount_usd": 4400000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-27",
-    "lead_investor": "Juspay",
-    "investors": [
-      "Juspay",
-      "Narayana Hrudayalaya Limited. Follow Us",
-      "Narayana Hrudayalaya Limited. In March"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
-      "https://entrackr.com/fintrackr/namma-yatris-revenue-grows-89-to-rs-375-cr-in-fy26-losses-narrow-15-12842953"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Green Aero",
     "sector": "",
     "sector_raw": null,
@@ -133,28 +239,6 @@
     "city": ""
   },
   {
-    "company_name": "GIVA",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Debt",
-    "stage_raw": "debt",
-    "amount": "$100M",
-    "amount_usd": 100000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-26",
-    "lead_investor": "Multiples Alternate Asset Management",
-    "investors": [
-      "Multiples Alternate Asset Management"
-    ],
-    "sources": [
-      "https://entrackr.com/news/giva-raises-rs-90-cr-from-blacksoil-for-retail-expansion-12842327",
-      "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Kiwi",
     "sector": "",
     "sector_raw": null,
@@ -170,93 +254,6 @@
     ],
     "sources": [
       "https://entrackr.com/fintrackr/kiwi-spends-rs-105-cr-on-ads-earns-rs-16-cr-revenue-in-fy26-12842213"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Finnable",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series C",
-    "stage_raw": "series_c",
-    "amount": "₹405 Cr ($48.8M)",
-    "amount_usd": 48795180.72,
-    "currency": "INR",
-    "announced_on": "2026-11-26",
-    "lead_investor": "Z47",
-    "investors": [
-      "Bharat Value Fund",
-      "Z47"
-    ],
-    "sources": [
-      "https://entrackr.com/news/finnable-raises-rs-405-cr-from-bharat-value-fund-kamath-brothers-others-12842322"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Orthopaedic healthcare startup OSSO",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "₹2.5 Cr ($301K)",
-    "amount_usd": 301204.82,
-    "currency": "INR",
-    "announced_on": "2026-11-25",
-    "lead_investor": "",
-    "investors": [
-      "OSSO",
-      "Rajeev Saraf"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/orthopaedic-healthcare-startup-osso-raises-rs-25-cr-in-extended-seed-round-12840772"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Fintech",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$100M",
-    "amount_usd": 100000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-24",
-    "lead_investor": "Prosus. The",
-    "investors": [
-      "Elevation Capital",
-      "Prosus. The"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/11/vegapay-to-raise-rs-384-cr-series-a-funding-led-by-prosus"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Enterprise data security startup Matters.AI",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$12M",
-    "amount_usd": 12000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-23",
-    "lead_investor": "Tanglin Venture Partners. IIFL Fintech Fund",
-    "investors": [
-      "Tanglin Venture Partners. IIFL Fintech Fund"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -329,23 +326,59 @@
     "city": ""
   },
   {
-    "company_name": "Funding",
+    "company_name": "Soket AI",
     "sector": "",
     "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$258.1M",
-    "amount_usd": 258100000.0,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$27M",
+    "amount_usd": 27000000.0,
     "currency": "USD",
-    "announced_on": "2026-11-07",
-    "lead_investor": "Multiples Alternate Asset Management. Bengaluru-based",
-    "investors": [
-      "Multiples Alternate Asset Management. Bengaluru-based"
-    ],
+    "announced_on": "2026-12-01",
+    "lead_investor": "",
+    "investors": [],
     "sources": [
-      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-02-nov-07-12791269"
+      "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725"
     ],
-    "confidence": 0.85,
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "PhysicsWallah",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Acquisition",
+    "stage_raw": "acquisition",
+    "amount": "₹60 Cr ($7.2M)",
+    "amount_usd": 7228915.66,
+    "currency": "INR",
+    "announced_on": "2026-12-01",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/physicswallah-to-acquire-college-vidya-teamlease-edtech-for-rs-134-cr-12857682"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "FirstCry-backed Swara Baby Products",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹240 Cr ($28.9M)",
+    "amount_usd": 28869879.52,
+    "currency": "INR",
+    "announced_on": "2026-12-01",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/firstcry-backed-swara-baby-products-raises-rs-2396-cr-from-anchor-investors-ahead-of-ipo-12857741"
+    ],
+    "confidence": 0.8,
     "summary": "",
     "city": ""
   },
@@ -363,63 +396,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "FirstCry-backed Swara Baby Products",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹800 Cr ($96.4M)",
-    "amount_usd": 96385542.17,
-    "currency": "INR",
-    "announced_on": "2026-11-27",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/firstcry-backed-swara-baby-products-fixes-rs-105-111-price-band-for-rs-800-cr-ipo-12844862"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Decoding: Henfruit",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$15M",
-    "amount_usd": 15000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-27",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/exclusive/decoding-henfruit-founder-retains-5808-stake-after-15-mn-series-a-12844932"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Delhivery",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "₹52 Cr ($6.3M)",
-    "amount_usd": 6250602.41,
-    "currency": "INR",
-    "announced_on": "2026-11-27",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -445,61 +421,80 @@
     "city": ""
   },
   {
-    "company_name": "Norwest Venture Partners",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Bridge",
-    "stage_raw": "bridge",
-    "amount": "$1.4B",
-    "amount_usd": 1350000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-26",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/norwest-venture-partners-sells-215-stake-in-amagi-for-rs-262-cr-through-block-deal-12844123"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Lakshya Aerotech",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "₹2.5 Cr ($301K)",
-    "amount_usd": 301204.82,
-    "currency": "INR",
-    "announced_on": "2026-11-25",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/lakshya-aerotech-raises-rs-25-cr-seed-round-from-samkhyaa-group-promoter-12840370"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Ionic Wealth",
+    "company_name": "GIVA",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹177 Cr ($21.3M)",
-    "amount_usd": 21325301.2,
-    "currency": "INR",
-    "announced_on": "2026-11-23",
-    "lead_investor": "Angel One",
+    "amount": "$100M",
+    "amount_usd": 100000000.0,
+    "currency": "USD",
+    "announced_on": "2026-11-26",
+    "lead_investor": "Multiples Alternate Asset Management",
     "investors": [
-      "Angel One"
+      "Multiples Alternate Asset Management"
     ],
     "sources": [
-      "https://yourstory.com/2026/11/ionic-wealth-secures-rs-177-cr-from-angel-one-others"
+      "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil"
     ],
     "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Ixana",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$16M",
+    "amount_usd": 16000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Freyr Energy",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$10M",
+    "amount_usd": 10000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "UPI",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹31 L ($38K)",
+    "amount_usd": 37506.02,
+    "currency": "INR",
+    "announced_on": "2026-12-01",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/upi-daily-average-transaction-volume-rises-to-824-mn-despite-monthly-decline-in-november-12855325"
+    ],
+    "confidence": 0.6,
     "summary": "",
     "city": ""
   },
@@ -555,6 +550,25 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/11/capri-global-raises-30-million-in-bonds-from-blueorchard-microfinance"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Namma Yatri's",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹38 Cr ($4.5M)",
+    "amount_usd": 4518072.29,
+    "currency": "INR",
+    "announced_on": "2026-11-26",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/namma-yatris-revenue-grows-89-to-rs-375-cr-in-fy26-losses-narrow-15-12842953"
     ],
     "confidence": 0.6,
     "summary": "",
