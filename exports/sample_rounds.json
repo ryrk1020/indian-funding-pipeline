@@ -1,5 +1,91 @@
 [
   {
+    "company_name": "HandyPanda",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Seed",
+    "stage_raw": "pre_seed",
+    "amount": "$1M",
+    "amount_usd": 1000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "Stargazer Fund",
+    "investors": [
+      "Stargazer Fund"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "VedaNova",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Seed",
+    "stage_raw": "pre_seed",
+    "amount": "$3M",
+    "amount_usd": 3000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "Mumbai-based Vsure Investment Affairs",
+    "investors": [
+      "Mumbai-based Vsure Investment Affairs"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/vedanova-raises-200k-in-pre-seed-round-at-3-mn-valuation-12858761"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Mobility infra startup Baaz",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "BIG Capital",
+    "investors": [
+      "BIG Capital"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Secret Alchemist",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$6M",
+    "amount_usd": 6000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "Unilever Ventures",
+    "investors": [
+      "DSG Consumer Partners",
+      "Rukam Capital. Meanwhile",
+      "Unilever Ventures"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/secret-alchemist-raises-6-mn-in-fresh-funding-round-12859773"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Ambak",
     "sector": "",
     "sector_raw": null,
@@ -139,13 +225,11 @@
     "amount_usd": 75000000.0,
     "currency": "USD",
     "announced_on": "2026-11-30",
-    "lead_investor": "Peak XV Partners. Follow Us",
+    "lead_investor": "Peak XV Partners. The",
     "investors": [
-      "Peak XV Partners. Follow Us",
       "Peak XV Partners. The"
     ],
     "sources": [
-      "https://entrackr.com/news/astrobase-raises-75-mn-in-series-a-led-by-peak-xv-12852460",
       "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
     ],
     "confidence": 0.85,
@@ -156,41 +240,18 @@
     "company_name": "Ripik.ai",
     "sector": "",
     "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
+    "stage": "Series B",
+    "stage_raw": "series_b",
     "amount": "$14M",
     "amount_usd": 14000000.0,
     "currency": "USD",
     "announced_on": "2026-11-30",
     "lead_investor": "Gaja Capital",
     "investors": [
-      "Gaja Capital",
-      "Titan Capital"
+      "Gaja Capital"
     ],
     "sources": [
-      "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
       "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Marico",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "$12.2M",
-    "amount_usd": 12200000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-30",
-    "lead_investor": "Vinayak Burman",
-    "investors": [
-      "Vinayak Burman"
-    ],
-    "sources": [
-      "https://entrackr.com/news/marico-acquires-additional-20-stake-in-cosmix-wellness-for-rs-11365-cr-12852584"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -212,27 +273,6 @@
     ],
     "sources": [
       "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Green Aero",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$14M",
-    "amount_usd": 14000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-26",
-    "lead_investor": "Crane Ventures",
-    "investors": [
-      "Crane Ventures"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/11/green-aero-raises-usd-14m-as-india-pushes-for-indigenous-jet-propulsion"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -326,6 +366,107 @@
     "city": ""
   },
   {
+    "company_name": "Actress Samantha Ruth Prabhu's",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$6M",
+    "amount_usd": 6000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "Unilever Ventures",
+    "investors": [
+      "DSG. The",
+      "Unilever Ventures"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "VC",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Debt",
+    "stage_raw": "debt",
+    "amount": "$756M",
+    "amount_usd": 756000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/vc-funding-rebounds-in-november-with-10-yoy-growth"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "FabHotels IPO: Anupam Mittal",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹463 Cr ($55.7M)",
+    "amount_usd": 55740963.86,
+    "currency": "INR",
+    "announced_on": "2026-12-02",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news-analysis/fabhotels-ipo-anupam-mittal-set-for-44x-returns-as-investors-offload-rs-463-cr-via-ofs-12857002"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Exclusive: Rangsons Aerospace",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹170 Cr ($20.5M)",
+    "amount_usd": 20481927.71,
+    "currency": "INR",
+    "announced_on": "2026-12-02",
+    "lead_investor": "ValueQuest Investment Advisors",
+    "investors": [
+      "Indian",
+      "ValueQuest Investment Advisors"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-rangsons-aerospace-raises-rs-170-cr-from-valuequest-at-rs-2025-cr-valuation-12858566"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "EzStays",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "$2M",
+    "amount_usd": 2000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-02",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/ezstays-raises-2-mn-ahead-of-sme-ipo-targets-drhp-filing-this-month-12858840"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Soket AI",
     "sector": "",
     "sector_raw": null,
@@ -383,44 +524,6 @@
     "city": ""
   },
   {
-    "company_name": "Exclusive: Battery Smart",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series C",
-    "stage_raw": "series_c",
-    "amount": "$440M",
-    "amount_usd": 440000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-29",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "XEBO.ai",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$10.5M",
-    "amount_usd": 10500000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-26",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/11/xeboai-bags-10-million-funding-from-emirates-growth-fund"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "GIVA",
     "sector": "",
     "sector_raw": null,
@@ -438,6 +541,25 @@
       "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil"
     ],
     "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Inflexor Ventures",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹1250 Cr ($150.6M)",
+    "amount_usd": 150602409.64,
+    "currency": "INR",
+    "announced_on": "2026-12-02",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/inflexor-ventures-secures-aiib-commitment-for-rs-1250-cr-fund-iii-12858554"
+    ],
+    "confidence": 0.6,
     "summary": "",
     "city": ""
   },
@@ -537,25 +659,6 @@
     "city": ""
   },
   {
-    "company_name": "Capri Global",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$30M",
-    "amount_usd": 30000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-26",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/11/capri-global-raises-30-million-in-bonds-from-blueorchard-microfinance"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Namma Yatri's",
     "sector": "",
     "sector_raw": null,
@@ -575,19 +678,19 @@
     "city": ""
   },
   {
-    "company_name": "Nexent Capital",
+    "company_name": "Capri Global",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "$1.0B",
-    "amount_usd": 1000000000.0,
+    "amount": "$30M",
+    "amount_usd": 30000000.0,
     "currency": "USD",
-    "announced_on": "2026-11-25",
+    "announced_on": "2026-11-26",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/11/nexent-capital-launches-1-billion-fund-focused-on-ai-data-centres-investments"
+      "https://yourstory.com/2026/11/capri-global-raises-30-million-in-bonds-from-blueorchard-microfinance"
     ],
     "confidence": 0.6,
     "summary": "",
