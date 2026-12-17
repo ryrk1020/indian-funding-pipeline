@@ -1,64 +1,174 @@
 [
   {
-    "company_name": "Constl",
+    "company_name": "Physis Capital",
     "sector": "",
     "sector_raw": null,
     "stage": "Pre-Series A",
     "stage_raw": "pre_series_a",
-    "amount": "$60M",
-    "amount_usd": 60000000.0,
+    "amount": "$3.9M",
+    "amount_usd": 3900000.0,
     "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "NIIF Infrastructure Finance",
+    "announced_on": "2026-12-17",
+    "lead_investor": "Physis Capital. Midamas Jewellery",
     "investors": [
-      "NIIF Infrastructure Finance"
+      "Atrium Angels",
+      "Physis Capital. Midamas Jewellery"
     ],
     "sources": [
-      "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281",
-      "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
+      "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Nabhdrishti Aerospace",
+    "company_name": "InCore Semiconductors",
     "sector": "",
     "sector_raw": null,
-    "stage": "Pre-Seed",
-    "stage_raw": "pre_seed",
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
     "amount": "$3M",
     "amount_usd": 3000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "IIMA Ventures",
+    "announced_on": "2026-12-17",
+    "lead_investor": "Peak XV Partners",
     "investors": [
-      "IIMA Ventures"
+      "Peak XV Partners"
     ],
     "sources": [
-      "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998"
+      "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "FreeFly",
+    "company_name": "Aktoria Robotics",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$6M",
+    "amount_usd": 6000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-16",
+    "lead_investor": "Accel",
+    "investors": [
+      "Accel",
+      "Y Combinator"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
+      "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Former Peak XV",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$3.7M",
+    "amount_usd": 3710000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-16",
+    "lead_investor": "Peak XV Partners",
+    "investors": [
+      "Antler",
+      "IIFL. Disclaimer",
+      "Kunal Shah",
+      "Peak XV Partners"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "SpaceRelays",
     "sector": "",
     "sector_raw": null,
     "stage": "Pre-Seed",
     "stage_raw": "pre_seed",
-    "amount": "$2.2M",
-    "amount_usd": 2200000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "OTP Ventures",
+    "amount": "₹8.6 Cr ($1M)",
+    "amount_usd": 1033734.94,
+    "currency": "INR",
+    "announced_on": "2026-12-16",
+    "lead_investor": "Campus Fund. Dhruva Space",
     "investors": [
-      "OTP Ventures",
-      "WestBridge Capital"
+      "Campus Fund. Dhruva Space"
     ],
     "sources": [
-      "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180"
+      "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Dessert brand Creme Castle",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
+    "lead_investor": "Sharrp Ventures",
+    "investors": [
+      "AYRA Ventures",
+      "Sharrp Ventures"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Exclusive: Unmannd",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Seed",
+    "stage_raw": "pre_seed",
+    "amount": "$5.2M",
+    "amount_usd": 5200000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
+    "lead_investor": "Accel",
+    "investors": [
+      "Accel"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Plush Miles",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$1M",
+    "amount_usd": 1000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
+    "lead_investor": "Climate Angels. Follow Us Delhi",
+    "investors": [
+      "Climate Angels. Follow Us Delhi"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/plush-miles-raises-seed-round-led-by-climate-angels-12913426"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -87,92 +197,6 @@
     "city": ""
   },
   {
-    "company_name": "Marriott",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$525M",
-    "amount_usd": 525000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-12",
-    "lead_investor": "",
-    "investors": [
-      "Singapore"
-    ],
-    "sources": [
-      "https://entrackr.com/news/marriott-joins-oyo-parent-prisms-ipo-with-rs-50-cr-investment-12902527"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Fintech startup TBX",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$30M",
-    "amount_usd": 30000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-11",
-    "lead_investor": "Unbound",
-    "investors": [
-      "Unbound",
-      "Unbound. Existing"
-    ],
-    "sources": [
-      "https://entrackr.com/news/tbx-formerly-transbnk-raises-30-mn-in-series-c-round-12897855",
-      "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "ZFunds",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "₹50 Cr ($6M)",
-    "amount_usd": 6024096.39,
-    "currency": "INR",
-    "announced_on": "2026-12-11",
-    "lead_investor": "",
-    "investors": [
-      "PB Fintech Chairman"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Elevation Capital",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$33M",
-    "amount_usd": 33000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-11",
-    "lead_investor": "SMBC Asia Rising Fund",
-    "investors": [
-      "SMBC Asia Rising Fund"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Navi",
     "sector": "",
     "sector_raw": null,
@@ -188,115 +212,6 @@
     ],
     "sources": [
       "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: QpiAI",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$32M",
-    "amount_usd": 32000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-11",
-    "lead_investor": "Pennives Venture",
-    "investors": [
-      "Kailash Ramanlal Jhaveri",
-      "Pennives Venture"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Oolka",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$45M",
-    "amount_usd": 45000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-10",
-    "lead_investor": "Bessemer Venture Partners",
-    "investors": [
-      "Bessemer Venture Partners",
-      "Prosus Ventures"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Consumer health brand Frido",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$26.9M",
-    "amount_usd": 26900000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-10",
-    "lead_investor": "Claypond Capital",
-    "investors": [
-      "Claypond Capital"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
-      "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "GEO AI startup Curium",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$9M",
-    "amount_usd": 9000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-09",
-    "lead_investor": "General Catalyst",
-    "investors": [
-      "General Catalyst",
-      "Vicus Ventures. The"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Basil",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "₹60 Cr ($7.2M)",
-    "amount_usd": 7228915.66,
-    "currency": "INR",
-    "announced_on": "2026-12-09",
-    "lead_investor": "Vertex Ventures SEA",
-    "investors": [
-      "Vertex Ventures SEA"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -366,7 +281,7 @@
     "city": ""
   },
   {
-    "company_name": "Fintech startup TBX",
+    "company_name": "TBX",
     "sector": "",
     "sector_raw": null,
     "stage": "Series A",
@@ -451,196 +366,203 @@
     "city": ""
   },
   {
-    "company_name": "Toys and games brand Skillmatics",
+    "company_name": "Kwality Wall’s",
     "sector": "",
     "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹600 Cr ($72.3M)",
-    "amount_usd": 72289156.63,
-    "currency": "INR",
-    "announced_on": "2026-12-14",
-    "lead_investor": "Premji Invest. The",
-    "investors": [
-      "Premji Invest. The"
-    ],
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$1.5M",
+    "amount_usd": 1500000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-17",
+    "lead_investor": "",
+    "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+      "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Nabhdrishti Aerospace",
+    "company_name": "Artha Venture Fund II",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "₹619 Cr ($74.6M)",
+    "amount_usd": 74578313.25,
+    "currency": "INR",
+    "announced_on": "2026-12-17",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "GenWorks Health",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹65 Cr ($7.8M)",
+    "amount_usd": 7831325.3,
+    "currency": "INR",
+    "announced_on": "2026-12-16",
+    "lead_investor": "",
+    "investors": [
+      "GenWorks",
+      "Wipro GE Healthcare. Entero Healthcare"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
+      "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Former Peak XV",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$335M",
+    "amount_usd": 335000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-16",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/former-peak-xv-partners-launch-mettle-capital-with-335-mn-fund-12913257",
+      "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Dynolt",
     "sector": "",
     "sector_raw": null,
     "stage": "Pre-Series A",
     "stage_raw": "pre_series_a",
-    "amount": "$14M",
-    "amount_usd": 14000000.0,
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-14",
+    "announced_on": "2026-12-16",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/nabhdrishti-aerospace-bags-rs-77-cr-scale-indigenous-jet-engine-manufacturing"
+      "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
+      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Hyderabad-based Trefoil Packaging",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹300 Cr ($36.1M)",
-    "amount_usd": 36144578.31,
-    "currency": "INR",
-    "announced_on": "2026-12-14",
-    "lead_investor": "HealthKois Fund III",
-    "investors": [
-      "HealthKois Fund III"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Melento",
+    "company_name": "Nykaa",
     "sector": "",
     "sector_raw": null,
     "stage": "Acquisition",
     "stage_raw": "acquisition",
-    "amount": "₹21000 Cr ($2.5B)",
-    "amount_usd": 2530120481.93,
+    "amount": "₹40 Cr ($4.9M)",
+    "amount_usd": 4867469.88,
     "currency": "INR",
-    "announced_on": "2026-12-14",
+    "announced_on": "2026-12-16",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/snippets/melento-acquires-enterprise-ai-startup-onecap-12906729"
+      "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Premji Invest",
+    "company_name": "GrowthCap Ventures",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "₹1000 Cr ($120.5M)",
+    "amount_usd": 120481927.71,
+    "currency": "INR",
+    "announced_on": "2026-12-16",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Exclusive: VyomIC",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹600 Cr ($72.3M)",
-    "amount_usd": 72289156.63,
-    "currency": "INR",
-    "announced_on": "2026-12-14",
-    "lead_investor": "Premji Invest",
-    "investors": [
-      "Premji Invest"
-    ],
-    "sources": [
-      "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Carlsberg India",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$2.7B",
-    "amount_usd": 2660000000.0,
+    "amount": "$11M",
+    "amount_usd": 11000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "",
-    "investors": [],
+    "announced_on": "2026-12-16",
+    "lead_investor": "Rainmatter Investments",
+    "investors": [
+      "BYT Capital",
+      "Rainmatter Investments",
+      "Speciale Invest"
+    ],
     "sources": [
-      "https://entrackr.com/news/carlsberg-india-fixes-ipo-price-band-at-rs-404-425-eyes-rs-24485-cr-valuation-12906861"
+      "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Navi",
+    "company_name": "Y Combinator backed Kara",
     "sector": "",
     "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹3000 Cr ($361.4M)",
-    "amount_usd": 361445783.13,
-    "currency": "INR",
-    "announced_on": "2026-12-11",
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$8.2M",
+    "amount_usd": 8200000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/news/navi-files-drhp-for-rs-3000-cr-ipo-to-infuse-rs-1200-cr-into-lending-arm-12897996"
+      "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Table Space",
+    "company_name": "ASTRM Intelligence Labs",
     "sector": "",
     "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹800 Cr ($96.4M)",
-    "amount_usd": 96385542.17,
-    "currency": "INR",
-    "announced_on": "2026-12-11",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/table-space-gets-sebi-nod-for-rs-800-cr-fresh-issue-12900154"
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$8.3M",
+    "amount_usd": 8300000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
+    "lead_investor": "General Catalyst",
+    "investors": [
+      "General Catalyst",
+      "Meraki Labs"
     ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "LIC, GIC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹1507 Cr ($181.6M)",
-    "amount_usd": 181566265.06,
-    "currency": "INR",
-    "announced_on": "2026-12-10",
-    "lead_investor": "",
-    "investors": [],
     "sources": [
-      "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Atomberg",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹596 Cr ($71.9M)",
-    "amount_usd": 71856626.51,
-    "currency": "INR",
-    "announced_on": "2026-12-10",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916"
+      "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -666,38 +588,95 @@
     "city": ""
   },
   {
-    "company_name": "Octopus Energy",
+    "company_name": "FincFriends",
     "sector": "",
     "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "",
-    "amount_usd": null,
-    "currency": "",
-    "announced_on": "2026-12-11",
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹393 Cr ($47.3M)",
+    "amount_usd": 47349397.59,
+    "currency": "INR",
+    "announced_on": "2026-12-17",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/snippets/octopus-energy-acquires-majority-stake-in-flock-energy-to-expand-india-presence-12900108"
+      "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
     ],
     "confidence": 0.6,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Tonbo Imaging, HBL Engineering",
+    "company_name": "InsurTech platform Probus",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹3.0 Cr ($361K)",
-    "amount_usd": 361445.78,
+    "amount": "₹65 Cr ($7.8M)",
+    "amount_usd": 7831325.3,
     "currency": "INR",
-    "announced_on": "2026-12-08",
+    "announced_on": "2026-12-15",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/tonbo-imaging-and-hbl-engineering-invests-apollyon-dynamics"
+      "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Country Delight",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$25M",
+    "amount_usd": 25000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Kitchen appliances brand Solara",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$720M",
+    "amount_usd": 720000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-15",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Satellite navigation startup VyomIC",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$11.5M",
+    "amount_usd": 11500000.0,
+    "currency": "USD",
+    "announced_on": "",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
     ],
     "confidence": 0.6,
     "summary": "",
