@@ -1,5 +1,50 @@
 [
   {
+    "company_name": "Healthcare startup Sugar.fit",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$17M",
+    "amount_usd": 17000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-18",
+    "lead_investor": "Bertelsmann India Investments",
+    "investors": [
+      "Bertelsmann India Investments",
+      "MassMutual Ventures. Earlier"
+    ],
+    "sources": [
+      "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "L Catterton",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$35.8M",
+    "amount_usd": 35800000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-18",
+    "lead_investor": "Sixth Sense Ventures",
+    "investors": [
+      "JAFCO Asia",
+      "Sixth Sense Ventures"
+    ],
+    "sources": [
+      "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Physis Capital",
     "sector": "",
     "sector_raw": null,
@@ -43,6 +88,48 @@
     "city": ""
   },
   {
+    "company_name": "Exclusive: Rio Innobev",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$4.5M",
+    "amount_usd": 4500000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-17",
+    "lead_investor": "Atomic Capital. The",
+    "investors": [
+      "Atomic Capital. The"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Plutas.ai",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$250M",
+    "amount_usd": 250000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-17",
+    "lead_investor": "Next Bharat Ventures",
+    "investors": [
+      "Next Bharat Ventures"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Aktoria Robotics",
     "sector": "",
     "sector_raw": null,
@@ -52,13 +139,11 @@
     "amount_usd": 6000000.0,
     "currency": "USD",
     "announced_on": "2026-12-16",
-    "lead_investor": "Accel",
+    "lead_investor": "",
     "investors": [
-      "Accel",
       "Y Combinator"
     ],
     "sources": [
-      "https://entrackr.com/snippets/aktoria-robotics-raises-6-mn-seed-round-led-by-accel-12913627",
       "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
     ],
     "confidence": 0.85,
@@ -66,24 +151,21 @@
     "city": ""
   },
   {
-    "company_name": "Former Peak XV",
+    "company_name": "Satellite navigation startup VyomIC",
     "sector": "",
     "sector_raw": null,
     "stage": "Series A",
     "stage_raw": "series_a",
-    "amount": "$3.7M",
-    "amount_usd": 3710000.0,
+    "amount": "$11.5M",
+    "amount_usd": 11500000.0,
     "currency": "USD",
     "announced_on": "2026-12-16",
-    "lead_investor": "Peak XV Partners",
+    "lead_investor": "Rainmatter",
     "investors": [
-      "Antler",
-      "IIFL. Disclaimer",
-      "Kunal Shah",
-      "Peak XV Partners"
+      "Rainmatter"
     ],
     "sources": [
-      "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
+      "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -105,70 +187,6 @@
     ],
     "sources": [
       "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Dessert brand Creme Castle",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$5M",
-    "amount_usd": 5000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "Sharrp Ventures",
-    "investors": [
-      "AYRA Ventures",
-      "Sharrp Ventures"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: Unmannd",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Seed",
-    "stage_raw": "pre_seed",
-    "amount": "$5.2M",
-    "amount_usd": 5200000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "Accel",
-    "investors": [
-      "Accel"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-unmannd-raises-rs-48-cr-in-seed-round-at-6x-valuation-premium-12911282"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Plush Miles",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$1M",
-    "amount_usd": 1000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "Climate Angels. Follow Us Delhi",
-    "investors": [
-      "Climate Angels. Follow Us Delhi"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/plush-miles-raises-seed-round-led-by-climate-angels-12913426"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -404,6 +422,28 @@
     "city": ""
   },
   {
+    "company_name": "YourNest VC",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹10 Cr ($1.2M)",
+    "amount_usd": 1204819.28,
+    "currency": "INR",
+    "announced_on": "2026-12-17",
+    "lead_investor": "YourNest Venture Capital",
+    "investors": [
+      "Theia Ventures. The",
+      "YourNest Venture Capital"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "GenWorks Health",
     "sector": "",
     "sector_raw": null,
@@ -430,8 +470,8 @@
     "company_name": "Former Peak XV",
     "sector": "",
     "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
+    "stage": "Series B",
+    "stage_raw": "series_b",
     "amount": "$335M",
     "amount_usd": 335000000.0,
     "currency": "USD",
@@ -439,7 +479,6 @@
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/news/former-peak-xv-partners-launch-mettle-capital-with-335-mn-fund-12913257",
       "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
     ],
     "confidence": 0.8,
@@ -461,67 +500,6 @@
     "sources": [
       "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
       "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Nykaa",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "₹40 Cr ($4.9M)",
-    "amount_usd": 4867469.88,
-    "currency": "INR",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-404-cr-12913280"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "GrowthCap Ventures",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "₹1000 Cr ($120.5M)",
-    "amount_usd": 120481927.71,
-    "currency": "INR",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/growthcap-ventures-launches-rs-1000-cr-fund-ii-to-back-deeptech-ai-and-fintech-startups-12913417"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: VyomIC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$11M",
-    "amount_usd": 11000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "Rainmatter Investments",
-    "investors": [
-      "BYT Capital",
-      "Rainmatter Investments",
-      "Speciale Invest"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -588,6 +566,25 @@
     "city": ""
   },
   {
+    "company_name": "Blume Ventures",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$260M",
+    "amount_usd": 260000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-18",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "FincFriends",
     "sector": "",
     "sector_raw": null,
@@ -601,25 +598,6 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "InsurTech platform Probus",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹65 Cr ($7.8M)",
-    "amount_usd": 7831325.3,
-    "currency": "INR",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -645,6 +623,25 @@
     "city": ""
   },
   {
+    "company_name": "InsurTech platform Probus",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹65 Cr ($7.8M)",
+    "amount_usd": 7831325.3,
+    "currency": "INR",
+    "announced_on": "2026-12-15",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Kitchen appliances brand Solara",
     "sector": "",
     "sector_raw": null,
@@ -658,25 +655,6 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Satellite navigation startup VyomIC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$11.5M",
-    "amount_usd": 11500000.0,
-    "currency": "USD",
-    "announced_on": "",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
     ],
     "confidence": 0.6,
     "summary": "",
