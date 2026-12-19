@@ -1,5 +1,28 @@
 [
   {
+    "company_name": "Funding",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$340M",
+    "amount_usd": 340000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-19",
+    "lead_investor": "Premji Invest",
+    "investors": [
+      "Mukesh Bansal",
+      "Premji Invest",
+      "Y Combinator"
+    ],
+    "sources": [
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Healthcare startup Sugar.fit",
     "sector": "",
     "sector_raw": null,
@@ -35,32 +58,35 @@
     "lead_investor": "Sixth Sense Ventures",
     "investors": [
       "JAFCO Asia",
+      "Oister Global. The",
       "Sixth Sense Ventures"
     ],
     "sources": [
-      "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489"
+      "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
+      "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Physis Capital",
+    "company_name": "Exclusive: WealthQ",
     "sector": "",
     "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$3.9M",
-    "amount_usd": 3900000.0,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$2.4M",
+    "amount_usd": 2400000.0,
     "currency": "USD",
-    "announced_on": "2026-12-17",
-    "lead_investor": "Physis Capital. Midamas Jewellery",
+    "announced_on": "2026-12-18",
+    "lead_investor": "Chiratae Ventures",
     "investors": [
-      "Atrium Angels",
-      "Physis Capital. Midamas Jewellery"
+      "Chiratae Ventures",
+      "Zeropearl VC. Follow Us AI-powered",
+      "Zeropearl VC. The"
     ],
     "sources": [
-      "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504"
+      "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -166,27 +192,6 @@
     ],
     "sources": [
       "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "SpaceRelays",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Seed",
-    "stage_raw": "pre_seed",
-    "amount": "₹8.6 Cr ($1M)",
-    "amount_usd": 1033734.94,
-    "currency": "INR",
-    "announced_on": "2026-12-16",
-    "lead_investor": "Campus Fund. Dhruva Space",
-    "investors": [
-      "Campus Fund. Dhruva Space"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -299,27 +304,6 @@
     "city": ""
   },
   {
-    "company_name": "TBX",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$25M",
-    "amount_usd": 25000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-04",
-    "lead_investor": "",
-    "investors": [
-      "Accion Venture Lab"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/tbx-formerly-transbnks-revenue-jumps-over-5x-to-rs-80-cr-in-fy26-12864643"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Indian",
     "sector": "",
     "sector_raw": null,
@@ -362,41 +346,57 @@
     "city": ""
   },
   {
-    "company_name": "Funding",
+    "company_name": "Battery Smart",
     "sector": "",
     "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$290M",
-    "amount_usd": 290000000.0,
-    "currency": "USD",
-    "announced_on": "2026-11-21",
-    "lead_investor": "IvyCap Ventures",
-    "investors": [
-      "IvyCap Ventures",
-      "Together Fund"
-    ],
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹1650 Cr ($198.8M)",
+    "amount_usd": 198795180.72,
+    "currency": "INR",
+    "announced_on": "2026-12-19",
+    "lead_investor": "",
+    "investors": [],
     "sources": [
-      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-16-nov-21-12829487"
+      "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-through-ipo-12927546"
     ],
-    "confidence": 0.85,
+    "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Kwality Wall’s",
+    "company_name": "Purplle",
     "sector": "",
     "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$1.5M",
-    "amount_usd": 1500000.0,
+    "stage": "Series E+",
+    "stage_raw": "series_e_plus",
+    "amount": "$500M",
+    "amount_usd": 500000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-17",
+    "announced_on": "2026-12-18",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180"
+      "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "CRED",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Acquisition",
+    "stage_raw": "acquisition",
+    "amount": "$900M",
+    "amount_usd": 900000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-18",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -444,23 +444,19 @@
     "city": ""
   },
   {
-    "company_name": "GenWorks Health",
+    "company_name": "Dynolt",
     "sector": "",
     "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹65 Cr ($7.8M)",
-    "amount_usd": 7831325.3,
-    "currency": "INR",
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
+    "currency": "USD",
     "announced_on": "2026-12-16",
     "lead_investor": "",
-    "investors": [
-      "GenWorks",
-      "Wipro GE Healthcare. Entero Healthcare"
-    ],
+    "investors": [],
     "sources": [
-      "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853",
-      "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
+      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -486,61 +482,22 @@
     "city": ""
   },
   {
-    "company_name": "Dynolt",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$5M",
-    "amount_usd": 5000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131",
-      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Y Combinator backed Kara",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$8.2M",
-    "amount_usd": 8200000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "ASTRM Intelligence Labs",
+    "company_name": "GenWorks Health",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "$8.3M",
-    "amount_usd": 8300000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "General Catalyst",
+    "amount": "₹65 Cr ($7.8M)",
+    "amount_usd": 7831325.3,
+    "currency": "INR",
+    "announced_on": "2026-12-16",
+    "lead_investor": "",
     "investors": [
-      "General Catalyst",
-      "Meraki Labs"
+      "GenWorks",
+      "Wipro GE Healthcare. Entero Healthcare"
     ],
     "sources": [
-      "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
+      "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -562,6 +519,25 @@
       "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
     ],
     "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "SaaS firm Savitar",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$45M",
+    "amount_usd": 45000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-19",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+    ],
+    "confidence": 0.6,
     "summary": "",
     "city": ""
   },
@@ -604,25 +580,6 @@
     "city": ""
   },
   {
-    "company_name": "Country Delight",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$25M",
-    "amount_usd": 25000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "InsurTech platform Probus",
     "sector": "",
     "sector_raw": null,
@@ -642,19 +599,19 @@
     "city": ""
   },
   {
-    "company_name": "Kitchen appliances brand Solara",
+    "company_name": "Country Delight",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "$720M",
-    "amount_usd": 720000000.0,
+    "amount": "$25M",
+    "amount_usd": 25000000.0,
     "currency": "USD",
     "announced_on": "2026-12-15",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
+      "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
     ],
     "confidence": 0.6,
     "summary": "",
