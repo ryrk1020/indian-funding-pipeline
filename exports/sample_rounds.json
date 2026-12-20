@@ -358,7 +358,7 @@
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-through-ipo-12927546"
+      "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -444,25 +444,6 @@
     "city": ""
   },
   {
-    "company_name": "Dynolt",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$5M",
-    "amount_usd": 5000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Former Peak XV",
     "sector": "",
     "sector_raw": null,
@@ -476,6 +457,25 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Dynolt",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-16",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -580,25 +580,6 @@
     "city": ""
   },
   {
-    "company_name": "InsurTech platform Probus",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹65 Cr ($7.8M)",
-    "amount_usd": 7831325.3,
-    "currency": "INR",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Country Delight",
     "sector": "",
     "sector_raw": null,
@@ -612,6 +593,25 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "InsurTech platform Probus",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹65 Cr ($7.8M)",
+    "amount_usd": 7831325.3,
+    "currency": "INR",
+    "announced_on": "2026-12-15",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
     ],
     "confidence": 0.6,
     "summary": "",
