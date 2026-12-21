@@ -93,69 +93,6 @@
     "city": ""
   },
   {
-    "company_name": "InCore Semiconductors",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$3M",
-    "amount_usd": 3000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-17",
-    "lead_investor": "Peak XV Partners",
-    "investors": [
-      "Peak XV Partners"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: Rio Innobev",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$4.5M",
-    "amount_usd": 4500000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-17",
-    "lead_investor": "Atomic Capital. The",
-    "investors": [
-      "Atomic Capital. The"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Plutas.ai",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$250M",
-    "amount_usd": 250000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-17",
-    "lead_investor": "Next Bharat Ventures",
-    "investors": [
-      "Next Bharat Ventures"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/plutasai-raises-rs-125-cr-in-seed-round-led-by-next-bharat-ventures-12918659"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Aktoria Robotics",
     "sector": "",
     "sector_raw": null,
@@ -346,6 +283,47 @@
     "city": ""
   },
   {
+    "company_name": "Pet care brand Nootie",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹11 Cr ($1.4M)",
+    "amount_usd": 1361445.78,
+    "currency": "INR",
+    "announced_on": "2026-12-21",
+    "lead_investor": "Kairon Capital. The",
+    "investors": [
+      "Divisa Family Office",
+      "Kairon Capital. The"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Lahori Zeera’s FY26",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "$46M",
+    "amount_usd": 46000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-21",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/lahori-zeeras-fy26-revenue-grows-to-rs-784-cr-coo-projects-rs-1150-cr-sales-in-fy27-12931837"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Battery Smart",
     "sector": "",
     "sector_raw": null,
@@ -397,66 +375,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Artha Venture Fund II",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "₹619 Cr ($74.6M)",
-    "amount_usd": 74578313.25,
-    "currency": "INR",
-    "announced_on": "2026-12-17",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/artha-venture-fund-ii-closes-at-rs-619-cr-12917444"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "YourNest VC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹10 Cr ($1.2M)",
-    "amount_usd": 1204819.28,
-    "currency": "INR",
-    "announced_on": "2026-12-17",
-    "lead_investor": "YourNest Venture Capital",
-    "investors": [
-      "Theia Ventures. The",
-      "YourNest Venture Capital"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/yournest-vc-leads-rs-10-cr-round-in-clean-energy-startup-hylan-power-one-12918053"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Former Peak XV",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$335M",
-    "amount_usd": 335000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -519,6 +437,44 @@
       "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
     ],
     "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Former Peak XV",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
+    "currency": "USD",
+    "announced_on": "",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Kharesiya Brands",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹20 Cr ($2.4M)",
+    "amount_usd": 2409638.55,
+    "currency": "INR",
+    "announced_on": "2026-12-21",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
+    ],
+    "confidence": 0.6,
     "summary": "",
     "city": ""
   },
@@ -593,25 +549,6 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "InsurTech platform Probus",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹65 Cr ($7.8M)",
-    "amount_usd": 7831325.3,
-    "currency": "INR",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
     ],
     "confidence": 0.6,
     "summary": "",
