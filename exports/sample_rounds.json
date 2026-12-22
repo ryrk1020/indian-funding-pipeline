@@ -1,5 +1,47 @@
 [
   {
+    "company_name": "Akshayakalpa Organic",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series D",
+    "stage_raw": "series_d",
+    "amount": "$50M",
+    "amount_usd": 50000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-21",
+    "lead_investor": "ABC Impact Fund",
+    "investors": [
+      "ABC Impact Fund"
+    ],
+    "sources": [
+      "https://entrackr.com/fintrackr/akshayakalpa-organic-revenue-grows-43-to-rs-552-cr-in-fy26-posts-maiden-profit-12932763"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "IIT Delhi",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$120M",
+    "amount_usd": 120000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-21",
+    "lead_investor": "Crane Ventures",
+    "investors": [
+      "Crane Ventures"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
@@ -26,19 +68,17 @@
     "company_name": "Healthcare startup Sugar.fit",
     "sector": "",
     "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
+    "stage": "Series B",
+    "stage_raw": "series_b",
     "amount": "$17M",
     "amount_usd": 17000000.0,
     "currency": "USD",
     "announced_on": "2026-12-18",
     "lead_investor": "Bertelsmann India Investments",
     "investors": [
-      "Bertelsmann India Investments",
-      "MassMutual Ventures. Earlier"
+      "Bertelsmann India Investments"
     ],
     "sources": [
-      "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
       "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
     ],
     "confidence": 0.85,
@@ -49,44 +89,18 @@
     "company_name": "L Catterton",
     "sector": "",
     "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$35.8M",
-    "amount_usd": 35800000.0,
-    "currency": "USD",
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "₹330 Cr ($39.8M)",
+    "amount_usd": 39759036.14,
+    "currency": "INR",
     "announced_on": "2026-12-18",
-    "lead_investor": "Sixth Sense Ventures",
+    "lead_investor": "",
     "investors": [
-      "JAFCO Asia",
-      "Oister Global. The",
-      "Sixth Sense Ventures"
+      "Oister Global. The"
     ],
     "sources": [
-      "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
       "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: WealthQ",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$2.4M",
-    "amount_usd": 2400000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "Chiratae Ventures",
-    "investors": [
-      "Chiratae Ventures",
-      "Zeropearl VC. Follow Us AI-powered",
-      "Zeropearl VC. The"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -199,27 +213,6 @@
     "city": ""
   },
   {
-    "company_name": "SuperBottoms",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$5M",
-    "amount_usd": 5000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-08",
-    "lead_investor": "Lok Capital",
-    "investors": [
-      "Lok Capital"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/superbottoms-posts-rs-94-cr-revenue-in-fy26-losses-narrow-57-12875661"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
@@ -279,6 +272,104 @@
       "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
     ],
     "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Hair health startup Traya",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "$54M",
+    "amount_usd": 54000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
+      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Healthcare startup Zoomedo",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Seed",
+    "stage_raw": "pre_seed",
+    "amount": "",
+    "amount_usd": null,
+    "currency": "",
+    "announced_on": "2026-12-22",
+    "lead_investor": "Nirmal Gehlot",
+    "investors": [
+      "Nirmal Gehlot"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Acko",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹1250 Cr ($150.6M)",
+    "amount_usd": 150602409.64,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/acko-files-drhp-for-rs-1250-cr-fresh-issue-amazon-lightspeed-among-ofs-sellers-12935343"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Acko",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹114 Cr ($13.7M)",
+    "amount_usd": 13734939.76,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/acko-posts-rs-114-cr-loss-in-h1-fy27-while-listed-peers-report-profits-12935947"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Triton Investment Advisors",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "₹275 Cr ($33.1M)",
+    "amount_usd": 33132530.12,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320"
+    ],
+    "confidence": 0.8,
     "summary": "",
     "city": ""
   },
@@ -362,25 +453,6 @@
     "city": ""
   },
   {
-    "company_name": "CRED",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "$900M",
-    "amount_usd": 900000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Dynolt",
     "sector": "",
     "sector_raw": null,
@@ -400,62 +472,78 @@
     "city": ""
   },
   {
-    "company_name": "GenWorks Health",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹65 Cr ($7.8M)",
-    "amount_usd": 7831325.3,
-    "currency": "INR",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [
-      "GenWorks",
-      "Wipro GE Healthcare. Entero Healthcare"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "PhonePe",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹201 Cr ($24.2M)",
-    "amount_usd": 24240963.86,
-    "currency": "INR",
-    "announced_on": "2026-12-09",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Former Peak XV",
     "sector": "",
     "sector_raw": null,
     "stage": "Series B",
     "stage_raw": "series_b",
-    "amount": "$5M",
-    "amount_usd": 5000000.0,
+    "amount": "$335M",
+    "amount_usd": 335000000.0,
     "currency": "USD",
-    "announced_on": "",
+    "announced_on": "2026-12-16",
     "lead_investor": "",
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
     ],
     "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Bergner India",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹250 Cr ($30.1M)",
+    "amount_usd": 30120481.93,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Nazara",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹350 Cr ($42.2M)",
+    "amount_usd": 42168674.7,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "A91 Partners",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$27M",
+    "amount_usd": 27000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/a91-partners-invests-rs-250-cr-in-bergner-india-12936167"
+    ],
+    "confidence": 0.6,
     "summary": "",
     "city": ""
   },
@@ -473,6 +561,25 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "BharatPe",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$2.0B",
+    "amount_usd": 2000000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-21",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/bharatpe-secures-rbi-final-authorisation-for-offline-and-online-pa-businesses-12933002"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -498,25 +605,6 @@
     "city": ""
   },
   {
-    "company_name": "Blume Ventures",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$260M",
-    "amount_usd": 260000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "FincFriends",
     "sector": "",
     "sector_raw": null,
@@ -530,25 +618,6 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Country Delight",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$25M",
-    "amount_usd": 25000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
     ],
     "confidence": 0.6,
     "summary": "",
