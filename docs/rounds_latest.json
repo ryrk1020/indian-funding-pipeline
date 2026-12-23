@@ -1,5 +1,48 @@
 [
   {
+    "company_name": "Exclusive: Zouk",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "$6.5M",
+    "amount_usd": 6500000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "Tata Capital. The",
+    "investors": [
+      "Tata Capital. The"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Solar financing platform Metafin",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "₹150 Cr ($18.1M)",
+    "amount_usd": 18072289.16,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "London-headquartered",
+    "investors": [
+      "London-headquartered"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
+      "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Akshayakalpa Organic",
     "sector": "",
     "sector_raw": null,
@@ -65,27 +108,6 @@
     "city": ""
   },
   {
-    "company_name": "Healthcare startup Sugar.fit",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$17M",
-    "amount_usd": 17000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "Bertelsmann India Investments",
-    "investors": [
-      "Bertelsmann India Investments"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "L Catterton",
     "sector": "",
     "sector_raw": null,
@@ -107,21 +129,21 @@
     "city": ""
   },
   {
-    "company_name": "Aktoria Robotics",
+    "company_name": "Healthcare startup Sugar.fit",
     "sector": "",
     "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$6M",
-    "amount_usd": 6000000.0,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$17M",
+    "amount_usd": 17000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
+    "announced_on": "2026-12-18",
+    "lead_investor": "Bertelsmann India Investments",
     "investors": [
-      "Y Combinator"
+      "Bertelsmann India Investments"
     ],
     "sources": [
-      "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
+      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -143,6 +165,27 @@
     ],
     "sources": [
       "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Aktoria Robotics",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Seed",
+    "stage_raw": "seed",
+    "amount": "$6M",
+    "amount_usd": 6000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-16",
+    "lead_investor": "",
+    "investors": [
+      "Y Combinator"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -186,27 +229,6 @@
     ],
     "sources": [
       "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Sid’s Farm",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$20.6M",
-    "amount_usd": 20600000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-09",
-    "lead_investor": "Omnivore",
-    "investors": [
-      "Omnivore"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/sids-farm-revenue-grows-46-to-rs-237-cr-in-fy26-losses-double-12880199"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -272,6 +294,64 @@
       "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
     ],
     "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Ice cream brand Hocco",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$49.5M",
+    "amount_usd": 49500000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
+      "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Redcliffe Labs",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "$113M",
+    "amount_usd": 113000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/redcliffe-labs-revenue-grows-meagre-12-to-rs-481-cr-in-fy26-12938576"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "PRISM",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "$830M",
+    "amount_usd": 830000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/prism-initiates-rs-2500-cr-debt-repayment-using-oyos-ipo-proceeds-12939192"
+    ],
+    "confidence": 0.8,
     "summary": "",
     "city": ""
   },
@@ -374,66 +454,6 @@
     "city": ""
   },
   {
-    "company_name": "Pet care brand Nootie",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹11 Cr ($1.4M)",
-    "amount_usd": 1361445.78,
-    "currency": "INR",
-    "announced_on": "2026-12-21",
-    "lead_investor": "Kairon Capital. The",
-    "investors": [
-      "Divisa Family Office",
-      "Kairon Capital. The"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Lahori Zeera’s FY26",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$46M",
-    "amount_usd": 46000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-21",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/lahori-zeeras-fy26-revenue-grows-to-rs-784-cr-coo-projects-rs-1150-cr-sales-in-fy27-12931837"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Battery Smart",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹1650 Cr ($198.8M)",
-    "amount_usd": 198795180.72,
-    "currency": "INR",
-    "announced_on": "2026-12-19",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Purplle",
     "sector": "",
     "sector_raw": null,
@@ -447,44 +467,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Dynolt",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$5M",
-    "amount_usd": 5000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Former Peak XV",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$335M",
-    "amount_usd": 335000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -548,19 +530,19 @@
     "city": ""
   },
   {
-    "company_name": "Kharesiya Brands",
+    "company_name": "Aavishkaar Capital",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹20 Cr ($2.4M)",
-    "amount_usd": 2409638.55,
-    "currency": "INR",
-    "announced_on": "2026-12-21",
+    "amount": "$2.1M",
+    "amount_usd": 2100000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-22",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
+      "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144"
     ],
     "confidence": 0.6,
     "summary": "",
