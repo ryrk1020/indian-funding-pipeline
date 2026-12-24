@@ -1,5 +1,70 @@
 [
   {
+    "company_name": "Atomberg Innovation",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "₹82 Cr ($9.9M)",
+    "amount_usd": 9878313.25,
+    "currency": "INR",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Mirae Asset Venture Investments",
+    "investors": [
+      "Aar EM Ventures",
+      "Mirae Asset Venture Investments"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Sarvam AI",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$234M",
+    "amount_usd": 234000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-24",
+    "lead_investor": "HCL Technologies",
+    "investors": [
+      "Bessemer Venture Partners",
+      "HCL Technologies"
+    ],
+    "sources": [
+      "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Palmonas",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$40M",
+    "amount_usd": 40000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Xponentia Capital",
+    "investors": [
+      "Xponentia Capital"
+    ],
+    "sources": [
+      "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Exclusive: Zouk",
     "sector": "",
     "sector_raw": null,
@@ -37,48 +102,6 @@
     "sources": [
       "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
       "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Akshayakalpa Organic",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series D",
-    "stage_raw": "series_d",
-    "amount": "$50M",
-    "amount_usd": 50000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-21",
-    "lead_investor": "ABC Impact Fund",
-    "investors": [
-      "ABC Impact Fund"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/akshayakalpa-organic-revenue-grows-43-to-rs-552-cr-in-fy26-posts-maiden-profit-12932763"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "IIT Delhi",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$120M",
-    "amount_usd": 120000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-21",
-    "lead_investor": "Crane Ventures",
-    "investors": [
-      "Crane Ventures"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/iit-delhi-incubator-startups-raise-over-120-mn-since-april-2025-12934214"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -150,48 +173,6 @@
     "city": ""
   },
   {
-    "company_name": "Satellite navigation startup VyomIC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$11.5M",
-    "amount_usd": 11500000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "Rainmatter",
-    "investors": [
-      "Rainmatter"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Aktoria Robotics",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$6M",
-    "amount_usd": 6000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [
-      "Y Combinator"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
@@ -208,27 +189,6 @@
     ],
     "sources": [
       "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Navi",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$100M",
-    "amount_usd": 100000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-11",
-    "lead_investor": "Elevation Capital",
-    "investors": [
-      "Elevation Capital"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/navi-swings-to-rs-131-cr-profit-in-h1-fy27-revenue-doubles-12898265"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -298,6 +258,46 @@
     "city": ""
   },
   {
+    "company_name": "Five Lasercut",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹20 Cr ($2.4M)",
+    "amount_usd": 2409638.55,
+    "currency": "INR",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Negen Undiscovered Value Fund",
+    "investors": [
+      "Negen Undiscovered Value Fund"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Swara Baby Products",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹400 Cr ($48.2M)",
+    "amount_usd": 48192771.08,
+    "currency": "INR",
+    "announced_on": "2026-12-24",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Ice cream brand Hocco",
     "sector": "",
     "sector_raw": null,
@@ -312,6 +312,30 @@
     "sources": [
       "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
       "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Bounce",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$27M",
+    "amount_usd": 27000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "Belgian",
+    "investors": [
+      "Belgian",
+      "Belgium-based",
+      "Eicher Motors"
+    ],
+    "sources": [
+      "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
+      "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -361,74 +385,14 @@
     "sector_raw": null,
     "stage": "Series C",
     "stage_raw": "series_c",
-    "amount": "$54M",
-    "amount_usd": 54000000.0,
-    "currency": "USD",
+    "amount": "₹500 Cr ($60.2M)",
+    "amount_usd": 60240963.86,
+    "currency": "INR",
     "announced_on": "2026-12-22",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
       "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Healthcare startup Zoomedo",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Seed",
-    "stage_raw": "pre_seed",
-    "amount": "",
-    "amount_usd": null,
-    "currency": "",
-    "announced_on": "2026-12-22",
-    "lead_investor": "Nirmal Gehlot",
-    "investors": [
-      "Nirmal Gehlot"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/healthcare-startup-zoomedo-raises-pre-seed-round-led-by-utkarsh-classes-founders-12934429"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Acko",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹1250 Cr ($150.6M)",
-    "amount_usd": 150602409.64,
-    "currency": "INR",
-    "announced_on": "2026-12-22",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/acko-files-drhp-for-rs-1250-cr-fresh-issue-amazon-lightspeed-among-ofs-sellers-12935343"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Acko",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹114 Cr ($13.7M)",
-    "amount_usd": 13734939.76,
-    "currency": "INR",
-    "announced_on": "2026-12-22",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/acko-posts-rs-114-cr-loss-in-h1-fy27-while-listed-peers-report-profits-12935947"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -454,57 +418,38 @@
     "city": ""
   },
   {
-    "company_name": "Purplle",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series E+",
-    "stage_raw": "series_e_plus",
-    "amount": "$500M",
-    "amount_usd": 500000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Bergner India",
+    "company_name": "Stable Money",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹250 Cr ($30.1M)",
-    "amount_usd": 30120481.93,
-    "currency": "INR",
-    "announced_on": "2026-12-22",
+    "amount": "$60M",
+    "amount_usd": 60000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+      "https://entrackr.com/fintrackr/stable-money-reports-rs-2439-cr-gross-revenue-in-fy26-losses-jumps-24x-12939799"
     ],
     "confidence": 0.6,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Nazara",
+    "company_name": "Groww",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹350 Cr ($42.2M)",
-    "amount_usd": 42168674.7,
+    "amount": "₹4 L ($5K)",
+    "amount_usd": 4819.28,
     "currency": "INR",
-    "announced_on": "2026-12-22",
+    "announced_on": "2026-12-23",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624"
+      "https://entrackr.com/news/groww-crosses-5-cr-demat-accounts-commands-over-20-market-share-12940263"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -549,25 +494,6 @@
     "city": ""
   },
   {
-    "company_name": "BharatPe",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$2.0B",
-    "amount_usd": 2000000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-21",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/bharatpe-secures-rbi-final-authorisation-for-offline-and-online-pa-businesses-12933002"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "SaaS firm Savitar",
     "sector": "",
     "sector_raw": null,
@@ -595,11 +521,30 @@
     "amount": "₹393 Cr ($47.3M)",
     "amount_usd": 47349397.59,
     "currency": "INR",
-    "announced_on": "2026-12-17",
+    "announced_on": "",
     "lead_investor": "",
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Bergner India",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹250 Cr ($30.1M)",
+    "amount_usd": 30120481.93,
+    "currency": "INR",
+    "announced_on": "",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
     ],
     "confidence": 0.6,
     "summary": "",
