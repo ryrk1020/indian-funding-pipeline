@@ -1,6 +1,71 @@
 [
   {
-    "company_name": "Sarvam AI's",
+    "company_name": "Funding",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$197.6M",
+    "amount_usd": 197600000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-26",
+    "lead_investor": "Verlinest. Ice",
+    "investors": [
+      "Eicher Motors",
+      "Verlinest. Ice"
+    ],
+    "sources": [
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Atomberg Innovation",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "₹82 Cr ($9.9M)",
+    "amount_usd": 9878313.25,
+    "currency": "INR",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Mirae Asset Venture Investments",
+    "investors": [
+      "Aar EM Ventures",
+      "Mirae Asset Venture Investments"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Unilever Ventures",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$3M",
+    "amount_usd": 3000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Unilever Ventures. The",
+    "investors": [
+      "Unilever Ventures. The"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Sarvam AI",
     "sector": "",
     "sector_raw": null,
     "stage": "Series B",
@@ -8,120 +73,79 @@
     "amount": "$234M",
     "amount_usd": 234000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-23",
-    "lead_investor": "HCLTech. More",
+    "announced_on": "2026-12-24",
+    "lead_investor": "HCL Technologies",
     "investors": [
-      "HCLTech. More"
+      "Bessemer Venture Partners",
+      "HCL Technologies"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/sarvam-ai-s-operating-revenue-surges-to-rs-45-crore-in-fy26-net-loss-more-than-triples-14110370.html"
+      "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Solar financing platform Metafin",
+    "company_name": "Palmonas",
     "sector": "",
     "sector_raw": null,
     "stage": "Series B",
     "stage_raw": "series_b",
-    "amount": "₹150 Cr ($18.1M)",
-    "amount_usd": 18072289.16,
-    "currency": "INR",
-    "announced_on": "2026-12-22",
-    "lead_investor": "London-headquartered",
+    "amount": "$40M",
+    "amount_usd": 40000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Xponentia Capital",
     "investors": [
-      "London-headquartered"
+      "Xponentia Capital"
     ],
     "sources": [
-      "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+      "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Weekly Funding Roundup: The",
+    "company_name": "Exclusive: Zouk",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "$6.5M",
+    "amount_usd": 6500000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "Tata Capital. The",
+    "investors": [
+      "Tata Capital. The"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
     "stage": "Pre-Series A",
     "stage_raw": "pre_series_a",
-    "amount": "$2.0B",
-    "amount_usd": 2000000000.0,
+    "amount": "$340M",
+    "amount_usd": 340000000.0,
     "currency": "USD",
     "announced_on": "2026-12-19",
-    "lead_investor": "",
+    "lead_investor": "Premji Invest",
     "investors": [
       "Mukesh Bansal",
-      "WestBridge Capital",
+      "Premji Invest",
       "Y Combinator"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/funding/weekly-funding-roundup-the-startup-deals-you-may-have-missed-in-week-of-december-20-14107508.html"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Blume Ventures",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$260M",
-    "amount_usd": 260000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "Blume Ventures",
-    "investors": [
-      "Blume Ventures"
-    ],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/blume-ventures-announces-final-close-of-fifth-fund-at-rs-2-400-crore-14106570.html"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Hyderabad-based Plutas.ai",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "₹12 Cr ($1.5M)",
-    "amount_usd": 1506024.1,
-    "currency": "INR",
-    "announced_on": "2026-12-18",
-    "lead_investor": "Next Bharat Ventures",
-    "investors": [
-      "Next Bharat Ventures"
-    ],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/hyderabad-based-plutas-ai-raises-rs-12-5-crore-in-seed-funding-led-by-next-bharat-ventures-14106876.html"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Healthcare startup Sugar.fit",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$17M",
-    "amount_usd": 17000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "Bertelsmann India Investments",
-    "investors": [
-      "Bertelsmann India Investments"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -149,340 +173,144 @@
     "city": ""
   },
   {
-    "company_name": "IIT Madras Research Park",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹1000 Cr ($120.5M)",
-    "amount_usd": 120481927.71,
-    "currency": "INR",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [
-      "Unicorn India Ventures"
-    ],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/iit-madras-research-park-taps-greenshoe-option-eyes-rs-1-000-crore-final-close-by-march-14105213.html"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Space-tech startup VyomIC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Seed",
-    "stage_raw": "pre_seed",
-    "amount": "$11.5M",
-    "amount_usd": 11500000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "Rainmatter. Startup",
-    "investors": [
-      "Rainmatter. Startup"
-    ],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/space-tech-startup-vyomic-raises-11-5-million-from-rainmatter-eyes-in-orbit-demonstration-in-2027-14105386.html"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Country Delight",
+    "company_name": "Healthcare startup Sugar.fit",
     "sector": "",
     "sector_raw": null,
     "stage": "Series B",
     "stage_raw": "series_b",
-    "amount": "$25M",
-    "amount_usd": 25000000.0,
+    "amount": "$17M",
+    "amount_usd": 17000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "ABC Impact. Hyderabad-based Sid",
+    "announced_on": "2026-12-18",
+    "lead_investor": "Bertelsmann India Investments",
     "investors": [
-      "ABC Impact. Hyderabad-based Sid"
+      "Bertelsmann India Investments"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/funding/country-delight-raises-25-million-from-temasek-to-expand-capacity-build-protein-portfolio-14104341.html"
+      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Licious",
+    "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
-    "stage": "Series E+",
-    "stage_raw": "series_e_plus",
-    "amount": "$250M",
-    "amount_usd": 250000000.0,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$390.5M",
+    "amount_usd": 390470000.0,
     "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "Temasek",
+    "announced_on": "2026-12-12",
+    "lead_investor": "Bessemer Venture Partners. Corporate",
     "investors": [
-      "Brunei Investment Agency",
-      "Temasek"
+      "Bessemer Venture Partners. Corporate",
+      "Lightspeed"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/licious-in-talks-to-raise-250-million-from-adia-vitruvian-tpg-otpp-early-investors-eye-exit-14104768.html"
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-07-dec-12-12901403"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "TBX",
+    "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
-    "stage": "Series C",
-    "stage_raw": "series_c",
-    "amount": "$30M",
-    "amount_usd": 30000000.0,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$208.8M",
+    "amount_usd": 208810000.0,
     "currency": "USD",
-    "announced_on": "2026-12-11",
-    "lead_investor": "Unbound. Funds",
+    "announced_on": "2026-12-05",
+    "lead_investor": "Peak XV Partners",
     "investors": [
-      "Unbound. Funds"
+      "Peak XV Partners"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/tbx-raises-30-million-in-series-c-round-led-by-unbound-14101501.html"
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261"
     ],
     "confidence": 0.85,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Block",
+    "company_name": "Indian",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$857M",
+    "amount_usd": 857000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-01",
+    "lead_investor": "GIVA",
+    "investors": [
+      "GIVA"
+    ],
+    "sources": [
+      "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Pilgrim's",
     "sector": "",
     "sector_raw": null,
     "stage": "Acquisition",
     "stage_raw": "acquisition",
-    "amount": "$402M",
-    "amount_usd": 402000000.0,
+    "amount": "$27.0B",
+    "amount_usd": 27000000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-09",
-    "lead_investor": "",
-    "investors": [
-      "Elevation Capital"
-    ],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/markets/block-deals-worth-over-400-million-peak-xv-to-pare-stakes-in-groww-meesho-elevation-to-trim-meesho-holding-14100067.html"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Anjali Labtech IPO",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹3000 Cr ($361.4M)",
-    "amount_usd": 361445783.13,
-    "currency": "INR",
-    "announced_on": "2026-12-23",
+    "announced_on": "2026-12-25",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://www.moneycontrol.com/news/business/ipo/anjali-labtech-ipo-allotment-today-december-23-on-bse-nse-mufg-intime-listing-day-strategy-14109898.html"
+      "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "River",
+    "company_name": "Five Lasercut",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "$110M",
-    "amount_usd": 110000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-22",
-    "lead_investor": "Ranjan Pai",
+    "amount": "₹20 Cr ($2.4M)",
+    "amount_usd": 2409638.55,
+    "currency": "INR",
+    "announced_on": "2026-12-24",
+    "lead_investor": "Negen Undiscovered Value Fund",
     "investors": [
-      "EV-focused",
-      "Ranjan Pai",
-      "Singularity AMC"
+      "Negen Undiscovered Value Fund"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/river-in-talks-to-raise-rs-1000-crore-at-nearly-4x-valuation-to-rs-7000-crore-14108756.html"
+      "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
     ],
     "confidence": 0.8,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Atomberg-backer Jungle Ventures",
+    "company_name": "Swara Baby Products",
     "sector": "",
     "sector_raw": null,
     "stage": "IPO",
     "stage_raw": "ipo",
-    "amount": "$20M",
-    "amount_usd": 20000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-21",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/atomberg-backer-jungle-ventures-earmarks-up-to-100-million-for-deeptech-bets-in-india-14108001.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Founder",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Grant",
-    "stage_raw": "grant",
-    "amount": "$10.3B",
-    "amount_usd": 10300000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-17",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/founder-stakes-in-unicorn-startups-rise-as-fewer-fundraises-buybacks-limit-dilution-14101651.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "AI-powered",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "₹245 Cr ($29.5M)",
-    "amount_usd": 29518072.29,
+    "amount": "₹400 Cr ($48.2M)",
+    "amount_usd": 48192771.08,
     "currency": "INR",
-    "announced_on": "2026-12-17",
+    "announced_on": "2026-12-24",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/ai-powered-men-s-fashion-startup-holy-drip-in-talks-to-raise-seed-round-from-peak-xv-cred-activate-14106283.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Ashish Agrawal, Ishaan Mittal",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$335M",
-    "amount_usd": 335000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/ashish-agrawal-ishaan-mittal-and-tejeshwi-sharma-raise-335-million-for-mettle-capitals-maiden-fund-14104701.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Ex-Tesla AI",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Seed",
-    "stage_raw": "seed",
-    "amount": "$40M",
-    "amount_usd": 40000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/ex-tesla-ai-lead-teams-up-ex-z47-md-sudipto-sannigrahi-eyes-over-40-million-for-new-robotics-startup-14104053.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Nykaa",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "₹40 Cr ($4.9M)",
-    "amount_usd": 4867469.88,
-    "currency": "INR",
-    "announced_on": "2026-12-15",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/nykaa-acquires-majority-stake-in-deepika-padukone-s-skincare-brand-82-e-14104733.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "OYO parent",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$2.5B",
-    "amount_usd": 2500000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-11",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/oyo-parent-raises-rs-1-507-crore-from-anchor-investors-lic-singapore-govt-khazanah-among-buyers-14101382.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Invariant AI",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "$2M",
-    "amount_usd": 2000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-10",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/funding/invariant-ai-in-talks-to-raise-2-million-from-boundless-ventures-others-to-build-physical-ai-compliance-platform-14100276.html"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Atomberg IPO: A91, Jungle Ventures",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$25M",
-    "amount_usd": 25000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-09",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/atomberg-ipo-a91-jungle-ventures-inflexor-set-for-up-to-14x-returns-in-rs-905-crore-ofs-14099367.html"
+      "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -497,14 +325,15 @@
     "amount": "$27M",
     "amount_usd": 27000000.0,
     "currency": "USD",
-    "announced_on": "",
-    "lead_investor": "Sofina",
+    "announced_on": "2026-12-23",
+    "lead_investor": "Belgian",
     "investors": [
-      "Eicher Motors",
-      "Sofina"
+      "Belgian",
+      "Belgium-based",
+      "Eicher Motors"
     ],
     "sources": [
-      "https://www.moneycontrol.com/news/business/funding/bounce-raises-rs-245-crore-from-eicher-motors-sofina-in-latest-boost-to-ev-funding-14110288.html",
+      "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
       "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
     ],
     "confidence": 0.8,
@@ -512,76 +341,76 @@
     "city": ""
   },
   {
-    "company_name": "Sarvam AI's",
+    "company_name": "PRISM",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "$830M",
+    "amount_usd": 830000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-23",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/prism-initiates-rs-2500-cr-debt-repayment-using-oyos-ipo-proceeds-12939192"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Hair health startup Traya",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "₹500 Cr ($60.2M)",
+    "amount_usd": 60240963.86,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "INDmoney's",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹1214 Cr ($146.3M)",
-    "amount_usd": 146265060.24,
+    "amount": "₹269 Cr ($32.4M)",
+    "amount_usd": 32409638.55,
     "currency": "INR",
     "announced_on": "2026-12-24",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/sarvam-bags-rs-250-crore-from-rdi-fund-energy-projects-sweep-allocation-in-second-cohort-14111001.html"
+      "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101"
     ],
     "confidence": 0.6,
     "summary": "",
     "city": ""
   },
   {
-    "company_name": "Carlsberg Share Price Live: Stock",
+    "company_name": "IIT Guwahati, NABARD",
     "sector": "",
     "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "",
-    "amount_usd": null,
-    "currency": "",
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹2.8 Cr ($331K)",
+    "amount_usd": 331325.3,
+    "currency": "INR",
     "announced_on": "2026-12-24",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://www.moneycontrol.com/news/business/ipo/carlsberg-share-price-live-carlsberg-india-ipo-stock-price-listing-today-bse-nse-liveblog-14110484.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Peak XV Partners, Speciale",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$8M",
-    "amount_usd": 8000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-23",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/peak-xv-partners-speciale-in-talks-to-invest-in-electric-tractor-startups-moonrider-autonxt-as-ev-bets-widen-14109923.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Indian VC",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$2.0B",
-    "amount_usd": 1970000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-23",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/indian-vc-fundraising-nearly-halves-to-2-billion-in-2026-as-investors-turn-selective-14109644.html"
+      "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -607,26 +436,7 @@
     "city": ""
   },
   {
-    "company_name": "TDB",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹5000 Cr ($602.4M)",
-    "amount_usd": 602409638.55,
-    "currency": "INR",
-    "announced_on": "2026-12-22",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/tdb-to-unveil-fresh-startup-funding-after-rs-3-000-crore-rdi-fund-boost-14108826.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "A91 Partners",
+    "company_name": "Stable Money",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
@@ -634,11 +444,30 @@
     "amount": "$60M",
     "amount_usd": 60000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-22",
+    "announced_on": "2026-12-23",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://www.moneycontrol.com/news/business/startup/a91-partners-invests-rs-250-crore-in-cookware-and-kitchenware-brand-bergner-india-14109177.html"
+      "https://entrackr.com/fintrackr/stable-money-reports-rs-2439-cr-gross-revenue-in-fy26-losses-jumps-24x-12939799"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Groww",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹4 L ($5K)",
+    "amount_usd": 4819.28,
+    "currency": "INR",
+    "announced_on": "2026-12-23",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/groww-crosses-5-cr-demat-accounts-commands-over-20-market-share-12940263"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -664,25 +493,6 @@
     "city": ""
   },
   {
-    "company_name": "AI-powered",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$65M",
-    "amount_usd": 65000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-21",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/ai-deals-keep-vcs-busy-as-investors-line-up-over-half-a-dozen-bets-in-year-end-funding-sprint-14108124.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "SaaS firm Savitar",
     "sector": "",
     "sector_raw": null,
@@ -696,63 +506,6 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "ED",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹14000 Cr ($1.7B)",
-    "amount_usd": 1686746987.95,
-    "currency": "INR",
-    "announced_on": "2026-12-18",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/ed-s-crypto-raids-in-2026-rise-find-rs-14-000-crore-of-crypto-assets-under-suspicion-of-fema-act-violation-14105830.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "NITI Aayog",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$440M",
-    "amount_usd": 440000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/niti-aayog-proposes-rs-3-500-crore-labs-to-help-startups-build-test-products-says-member-abhay-karandikar-14106809.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "L Catterton",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹245 Cr ($29.5M)",
-    "amount_usd": 29518072.29,
-    "currency": "INR",
-    "announced_on": "2026-12-18",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/l-catterton-leads-rs-330-crore-funding-round-in-logistics-startup-prozo-14106947.html"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -778,154 +531,21 @@
     "city": ""
   },
   {
-    "company_name": "Premji Invest",
+    "company_name": "Solar financing platform Metafin",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "$20.0B",
-    "amount_usd": 20000000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/premji-invest-looks-beyond-equities-bets-on-alternative-assets-under-incoming-ceo-vadapally-14102842.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "FedEx",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$1.0B",
-    "amount_usd": 1000000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/fedex-has-invested-over-1-billion-aims-to-double-india-business-in-3-years-says-ceo-14103111.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Premji Invest",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$75M",
-    "amount_usd": 75000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-14",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/premji-invest-leads-rs-600-crore-investment-in-toy-maker-skillmatics-14103368.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Amazon",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹3073 Cr ($370.2M)",
-    "amount_usd": 370240963.86,
-    "currency": "INR",
-    "announced_on": "2026-12-11",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/amazon-to-keep-investing-in-quick-commerce-says-india-head-insists-assortment-gap-remains-and-competition-is-noise-14101310.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Skyroot",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$500M",
-    "amount_usd": 500000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-10",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/skyroot-needs-500-million-to-ramp-up-launches-founder-says-14101194.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Beauty",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹2.0 Cr ($241K)",
-    "amount_usd": 240963.86,
-    "currency": "INR",
-    "announced_on": "2026-12-08",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/beauty-wars-nykaa-owned-dot-and-key-sues-honasa-delhi-hc-over-alleged-ad-disparagement-seeks-rs-2-crore-14099103.html"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Hair health startup Traya",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹500 Cr ($60.2M)",
-    "amount_usd": 60240963.86,
+    "amount": "₹150 Cr ($18.1M)",
+    "amount_usd": 18072289.16,
     "currency": "INR",
     "announced_on": "",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+      "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
     ],
     "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Rapido’s Ownly",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "",
-    "amount_usd": null,
-    "currency": "",
-    "announced_on": "2026-12-16",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://www.moneycontrol.com/news/business/startup/rapido-s-ownly-crosses-10-million-orders-in-bengaluru-expands-to-eight-cities-14105524.html"
-    ],
-    "confidence": 0.4,
     "summary": "",
     "city": ""
   }
