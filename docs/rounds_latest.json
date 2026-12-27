@@ -22,6 +22,28 @@
     "city": ""
   },
   {
+    "company_name": "Roots Ventures",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$2.5M",
+    "amount_usd": 2500000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-26",
+    "lead_investor": "Roots Ventures",
+    "investors": [
+      "Antler",
+      "Roots Ventures"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Atomberg Innovation",
     "sector": "",
     "sector_raw": null,
@@ -129,6 +151,27 @@
     "city": ""
   },
   {
+    "company_name": "Solar financing platform Metafin",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "₹150 Cr ($18.1M)",
+    "amount_usd": 18072289.16,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "London-headquartered",
+    "investors": [
+      "London-headquartered"
+    ],
+    "sources": [
+      "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
@@ -167,27 +210,6 @@
     ],
     "sources": [
       "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Healthcare startup Sugar.fit",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$17M",
-    "amount_usd": 17000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-18",
-    "lead_investor": "Bertelsmann India Investments",
-    "investors": [
-      "Bertelsmann India Investments"
-    ],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -341,44 +363,6 @@
     "city": ""
   },
   {
-    "company_name": "PRISM",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "$830M",
-    "amount_usd": 830000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-23",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/news/prism-initiates-rs-2500-cr-debt-repayment-using-oyos-ipo-proceeds-12939192"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Hair health startup Traya",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series C",
-    "stage_raw": "series_c",
-    "amount": "₹500 Cr ($60.2M)",
-    "amount_usd": 60240963.86,
-    "currency": "INR",
-    "announced_on": "2026-12-22",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "INDmoney's",
     "sector": "",
     "sector_raw": null,
@@ -493,25 +477,6 @@
     "city": ""
   },
   {
-    "company_name": "SaaS firm Savitar",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$45M",
-    "amount_usd": 45000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-19",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "FincFriends",
     "sector": "",
     "sector_raw": null,
@@ -531,19 +496,57 @@
     "city": ""
   },
   {
-    "company_name": "Solar financing platform Metafin",
+    "company_name": "SaaS firm Savitar",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹150 Cr ($18.1M)",
-    "amount_usd": 18072289.16,
+    "amount": "$45M",
+    "amount_usd": 45000000.0,
+    "currency": "USD",
+    "announced_on": "",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Hair health startup Traya",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹500 Cr ($60.2M)",
+    "amount_usd": 60240963.86,
     "currency": "INR",
     "announced_on": "",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Healthcare startup Sugar.fit",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$17M",
+    "amount_usd": 17000000.0,
+    "currency": "USD",
+    "announced_on": "",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
     ],
     "confidence": 0.6,
     "summary": "",
