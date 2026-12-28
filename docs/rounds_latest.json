@@ -1,5 +1,71 @@
 [
   {
+    "company_name": "Defence-tech startup UNMANND",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Seed",
+    "stage_raw": "pre_seed",
+    "amount": "$5M",
+    "amount_usd": 5000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-28",
+    "lead_investor": "Accel",
+    "investors": [
+      "Accel",
+      "Elevation Capital. Green Aero",
+      "Speciale Invest"
+    ],
+    "sources": [
+      "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+      "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Olyv",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Acquisition",
+    "stage_raw": "acquisition",
+    "amount": "$30M",
+    "amount_usd": 30000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-28",
+    "lead_investor": "Nandan Nilekani",
+    "investors": [
+      "Nandan Nilekani"
+    ],
+    "sources": [
+      "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Fast&Up",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series D",
+    "stage_raw": "series_d",
+    "amount": "$72M",
+    "amount_usd": 72000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-28",
+    "lead_investor": "Elev8 Venture Partners",
+    "investors": [
+      "Elev8 Venture Partners"
+    ],
+    "sources": [
+      "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Funding",
     "sector": "",
     "sector_raw": null,
@@ -124,27 +190,6 @@
     ],
     "sources": [
       "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: Zouk",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series C",
-    "stage_raw": "series_c",
-    "amount": "$6.5M",
-    "amount_usd": 6500000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-23",
-    "lead_investor": "Tata Capital. The",
-    "investors": [
-      "Tata Capital. The"
-    ],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -280,6 +325,25 @@
     "city": ""
   },
   {
+    "company_name": "Exclusive: Uppercase",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$3M",
+    "amount_usd": 3000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-28",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Pilgrim's",
     "sector": "",
     "sector_raw": null,
@@ -363,6 +427,25 @@
     "city": ""
   },
   {
+    "company_name": "Hair health startup Traya",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series C",
+    "stage_raw": "series_c",
+    "amount": "₹500 Cr ($60.2M)",
+    "amount_usd": 60240963.86,
+    "currency": "INR",
+    "announced_on": "2026-12-22",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "INDmoney's",
     "sector": "",
     "sector_raw": null,
@@ -420,25 +503,6 @@
     "city": ""
   },
   {
-    "company_name": "Stable Money",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$60M",
-    "amount_usd": 60000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-23",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/stable-money-reports-rs-2439-cr-gross-revenue-in-fy26-losses-jumps-24x-12939799"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Groww",
     "sector": "",
     "sector_raw": null,
@@ -477,25 +541,6 @@
     "city": ""
   },
   {
-    "company_name": "FincFriends",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹393 Cr ($47.3M)",
-    "amount_usd": 47349397.59,
-    "currency": "INR",
-    "announced_on": "2026-12-17",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "SaaS firm Savitar",
     "sector": "",
     "sector_raw": null,
@@ -504,49 +549,11 @@
     "amount": "$45M",
     "amount_usd": 45000000.0,
     "currency": "USD",
-    "announced_on": "",
+    "announced_on": "2026-12-19",
     "lead_investor": "",
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Hair health startup Traya",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹500 Cr ($60.2M)",
-    "amount_usd": 60240963.86,
-    "currency": "INR",
-    "announced_on": "",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Healthcare startup Sugar.fit",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "$17M",
-    "amount_usd": 17000000.0,
-    "currency": "USD",
-    "announced_on": "",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
     ],
     "confidence": 0.6,
     "summary": "",
