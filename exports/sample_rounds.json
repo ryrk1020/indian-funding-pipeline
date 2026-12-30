@@ -1,5 +1,70 @@
 [
   {
+    "company_name": "Update: Dvar AI",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Seed",
+    "stage_raw": "pre_seed",
+    "amount": "$6M",
+    "amount_usd": 6000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-30",
+    "lead_investor": "General Catalyst",
+    "investors": [
+      "General Catalyst",
+      "QED Investors",
+      "QED Investors. Follow Us AI"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Indian",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series A",
+    "stage_raw": "series_a",
+    "amount": "$12.9B",
+    "amount_usd": 12900000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-30",
+    "lead_investor": "Entrackr",
+    "investors": [
+      "Entrackr"
+    ],
+    "sources": [
+      "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Exclusive: Masai School",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$10M",
+    "amount_usd": 10000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-29",
+    "lead_investor": "",
+    "investors": [
+      "Capria Ventures"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Defence-tech startup UNMANND",
     "sector": "",
     "sector_raw": null,
@@ -11,9 +76,7 @@
     "announced_on": "2026-12-28",
     "lead_investor": "Accel",
     "investors": [
-      "Accel",
-      "Elevation Capital. Green Aero",
-      "Speciale Invest"
+      "Accel"
     ],
     "sources": [
       "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
@@ -153,48 +216,6 @@
     "city": ""
   },
   {
-    "company_name": "Unilever Ventures",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$3M",
-    "amount_usd": 3000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-24",
-    "lead_investor": "Unilever Ventures. The",
-    "investors": [
-      "Unilever Ventures. The"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Palmonas",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$40M",
-    "amount_usd": 40000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-24",
-    "lead_investor": "Xponentia Capital",
-    "investors": [
-      "Xponentia Capital"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/palmonas-clocks-6x-revenue-growth-to-rs-231-cr-in-fy26-ad-cost-balloons-7x-12943569"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Solar financing platform Metafin",
     "sector": "",
     "sector_raw": null,
@@ -303,23 +324,61 @@
     "city": ""
   },
   {
-    "company_name": "Indian",
+    "company_name": "Hangyo",
     "sector": "",
     "sector_raw": null,
-    "stage": "Series A",
-    "stage_raw": "series_a",
-    "amount": "$857M",
-    "amount_usd": 857000000.0,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$30M",
+    "amount_usd": 30000000.0,
     "currency": "USD",
-    "announced_on": "2026-12-01",
-    "lead_investor": "GIVA",
+    "announced_on": "2026-12-30",
+    "lead_investor": "Faering Capital",
     "investors": [
-      "GIVA"
+      "Faering Capital"
     ],
     "sources": [
-      "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"
+      "https://entrackr.com/fintrackr/hangyo-posts-rs-329-cr-revenue-in-fy26-profit-nosedives-87-12962615"
     ],
-    "confidence": 0.85,
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "MoveInSync",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹320 Cr ($38.6M)",
+    "amount_usd": 38554216.87,
+    "currency": "INR",
+    "announced_on": "2026-12-30",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/moveinsync-files-drhp-for-rs-320-cr-ipo-nexus-inventus-bvp-and-others-to-sell-shares-12963029"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Spinny",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "$780M",
+    "amount_usd": 780000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-30",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/spinny-posts-25-growth-for-second-straight-year-revenue-nears-rs-6000-cr-in-fy26-12963312"
+    ],
+    "confidence": 0.8,
     "summary": "",
     "city": ""
   },
@@ -356,46 +415,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Five Lasercut",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹20 Cr ($2.4M)",
-    "amount_usd": 2409638.55,
-    "currency": "INR",
-    "announced_on": "2026-12-24",
-    "lead_investor": "Negen Undiscovered Value Fund",
-    "investors": [
-      "Negen Undiscovered Value Fund"
-    ],
-    "sources": [
-      "https://entrackr.com/snippets/five-lasercut-raises-rs-20-cr-led-by-negen-capital-12943070"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Swara Baby Products",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "IPO",
-    "stage_raw": "ipo",
-    "amount": "₹400 Cr ($48.2M)",
-    "amount_usd": 48192771.08,
-    "currency": "INR",
-    "announced_on": "2026-12-24",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/swara-baby-products-crosses-rs-400-cr-revenue-in-q2-fy27-profit-rises-35-12943628"
     ],
     "confidence": 0.8,
     "summary": "",
@@ -462,6 +481,25 @@
     "city": ""
   },
   {
+    "company_name": "IIT Guwahati, NABARD",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹2.8 Cr ($331K)",
+    "amount_usd": 331325.3,
+    "currency": "INR",
+    "announced_on": "2026-12-24",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "INDmoney's",
     "sector": "",
     "sector_raw": null,
@@ -481,19 +519,19 @@
     "city": ""
   },
   {
-    "company_name": "IIT Guwahati, NABARD",
+    "company_name": "Ice cream brand Hocco",
     "sector": "",
     "sector_raw": null,
     "stage": "Undisclosed",
     "stage_raw": "undisclosed",
-    "amount": "₹2.8 Cr ($331K)",
-    "amount_usd": 331325.3,
+    "amount": "₹460 Cr ($55.4M)",
+    "amount_usd": 55421686.75,
     "currency": "INR",
-    "announced_on": "2026-12-24",
+    "announced_on": "2026-12-23",
     "lead_investor": "",
     "investors": [],
     "sources": [
-      "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359"
+      "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
     ],
     "confidence": 0.6,
     "summary": "",
@@ -532,25 +570,6 @@
     "investors": [],
     "sources": [
       "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Ice cream brand Hocco",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹460 Cr ($55.4M)",
-    "amount_usd": 55421686.75,
-    "currency": "INR",
-    "announced_on": "",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
     ],
     "confidence": 0.6,
     "summary": "",
