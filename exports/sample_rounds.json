@@ -1,5 +1,26 @@
 [
   {
+    "company_name": "Exclusive: ProcMart",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$5.3M",
+    "amount_usd": 5300000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-31",
+    "lead_investor": "Fundamentum",
+    "investors": [
+      "Fundamentum"
+    ],
+    "sources": [
+      "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Update: Dvar AI",
     "sector": "",
     "sector_raw": null,
@@ -76,32 +97,13 @@
     "announced_on": "2026-12-28",
     "lead_investor": "Accel",
     "investors": [
-      "Accel"
+      "Accel",
+      "Elevation Capital. Green Aero",
+      "Speciale Invest"
     ],
     "sources": [
       "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
       "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Olyv",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "$30M",
-    "amount_usd": 30000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-28",
-    "lead_investor": "Nandan Nilekani",
-    "investors": [
-      "Nandan Nilekani"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -150,28 +152,6 @@
     "city": ""
   },
   {
-    "company_name": "Funding",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Pre-Series A",
-    "stage_raw": "pre_series_a",
-    "amount": "$197.6M",
-    "amount_usd": 197600000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-26",
-    "lead_investor": "Verlinest. Ice",
-    "investors": [
-      "Eicher Motors",
-      "Verlinest. Ice"
-    ],
-    "sources": [
-      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Roots Ventures",
     "sector": "",
     "sector_raw": null,
@@ -188,6 +168,28 @@
     ],
     "sources": [
       "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "Funding",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Pre-Series A",
+    "stage_raw": "pre_series_a",
+    "amount": "$197.6M",
+    "amount_usd": 197600000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-26",
+    "lead_investor": "Verlinest. Ice",
+    "investors": [
+      "Eicher Motors",
+      "Verlinest. Ice"
+    ],
+    "sources": [
+      "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -324,6 +326,25 @@
     "city": ""
   },
   {
+    "company_name": "Unacademy’s",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Acquisition",
+    "stage_raw": "acquisition",
+    "amount": "$200M",
+    "amount_usd": 200000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-31",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Hangyo",
     "sector": "",
     "sector_raw": null,
@@ -402,25 +423,6 @@
     "city": ""
   },
   {
-    "company_name": "Pilgrim's",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Acquisition",
-    "stage_raw": "acquisition",
-    "amount": "$27.0B",
-    "amount_usd": 27000000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-25",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
     "company_name": "Bounce",
     "sector": "",
     "sector_raw": null,
@@ -462,6 +464,44 @@
     "city": ""
   },
   {
+    "company_name": "The Souled Store",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "₹700 Cr ($84.3M)",
+    "amount_usd": 84337349.4,
+    "currency": "INR",
+    "announced_on": "2026-12-31",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
+    "company_name": "BookMyShow",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Undisclosed",
+    "stage_raw": "undisclosed",
+    "amount": "$40M",
+    "amount_usd": 40000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-30",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/fintrackr/bookmyshow-posts-rs-2061-cr-revenue-in-fy26-profit-tanks-54-12963943"
+    ],
+    "confidence": 0.6,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Livspace",
     "sector": "",
     "sector_raw": null,
@@ -475,44 +515,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/news/livspace-posts-rs-1339-cr-revenue-in-fy26-targets-ebitda-breakeven-in-q4-fy27-12959010"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "IIT Guwahati, NABARD",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹2.8 Cr ($331K)",
-    "amount_usd": 331325.3,
-    "currency": "INR",
-    "announced_on": "2026-12-24",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359"
-    ],
-    "confidence": 0.6,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "INDmoney's",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Undisclosed",
-    "stage_raw": "undisclosed",
-    "amount": "₹269 Cr ($32.4M)",
-    "amount_usd": 32409638.55,
-    "currency": "INR",
-    "announced_on": "2026-12-24",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101"
     ],
     "confidence": 0.6,
     "summary": "",
