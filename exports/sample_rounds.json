@@ -21,6 +21,28 @@
     "city": ""
   },
   {
+    "company_name": "Sahi",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "Series B",
+    "stage_raw": "series_b",
+    "amount": "$50M",
+    "amount_usd": 50000000.0,
+    "currency": "USD",
+    "announced_on": "2026-12-31",
+    "lead_investor": "Accel",
+    "investors": [
+      "Accel",
+      "Groww"
+    ],
+    "sources": [
+      "https://entrackr.com/fintrackr/sahi-reports-rs-60-cr-revenue-in-fy26-spends-rs-61-cr-on-advertising-12970136"
+    ],
+    "confidence": 0.85,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Update: Dvar AI",
     "sector": "",
     "sector_raw": null,
@@ -104,27 +126,6 @@
     "sources": [
       "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
       "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
-    ],
-    "confidence": 0.85,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Fast&Up",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series D",
-    "stage_raw": "series_d",
-    "amount": "$72M",
-    "amount_usd": 72000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-28",
-    "lead_investor": "Elev8 Venture Partners",
-    "investors": [
-      "Elev8 Venture Partners"
-    ],
-    "sources": [
-      "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601"
     ],
     "confidence": 0.85,
     "summary": "",
@@ -326,6 +327,25 @@
     "city": ""
   },
   {
+    "company_name": "Zepto",
+    "sector": "",
+    "sector_raw": null,
+    "stage": "IPO",
+    "stage_raw": "ipo",
+    "amount": "₹444 Cr ($53.5M)",
+    "amount_usd": 53537349.4,
+    "currency": "INR",
+    "announced_on": "2027-01-01",
+    "lead_investor": "",
+    "investors": [],
+    "sources": [
+      "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298"
+    ],
+    "confidence": 0.8,
+    "summary": "",
+    "city": ""
+  },
+  {
     "company_name": "Unacademy’s",
     "sector": "",
     "sector_raw": null,
@@ -398,25 +418,6 @@
     "investors": [],
     "sources": [
       "https://entrackr.com/news/spinny-posts-25-growth-for-second-straight-year-revenue-nears-rs-6000-cr-in-fy26-12963312"
-    ],
-    "confidence": 0.8,
-    "summary": "",
-    "city": ""
-  },
-  {
-    "company_name": "Exclusive: Uppercase",
-    "sector": "",
-    "sector_raw": null,
-    "stage": "Series B",
-    "stage_raw": "series_b",
-    "amount": "$3M",
-    "amount_usd": 3000000.0,
-    "currency": "USD",
-    "announced_on": "2026-12-28",
-    "lead_investor": "",
-    "investors": [],
-    "sources": [
-      "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
     ],
     "confidence": 0.8,
     "summary": "",
