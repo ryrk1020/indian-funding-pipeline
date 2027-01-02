@@ -211,6 +211,13 @@ class OpenRouterEnricher:
         ) from last_exc
 
 
+def _is_lead_investor(value: object) -> bool:
+    """Require an affirmative label before promoting an investor to lead."""
+    if isinstance(value, str):
+        return value.strip().lower() in {"true", "yes", "1"}
+    return value == 1  # JSON true or numeric 1
+
+
 def _sanitize_llm_payload(p: dict) -> dict:
     """Cheap schema-friendliness fixes: blank → None, numeric coercion, etc."""
     out: dict = {}
@@ -236,7 +243,7 @@ def _sanitize_llm_payload(p: dict) -> dict:
             if isinstance(x, str):
                 norm.append({"name": x, "lead": False})
             elif isinstance(x, dict) and x.get("name"):
-                norm.append({"name": x["name"], "lead": bool(x.get("lead", False))})
+                norm.append({"name": x["name"], "lead": _is_lead_investor(x.get("lead"))})
     out["investors"] = norm
     # stage / currency: normalize case
     if isinstance(out.get("stage"), str):
