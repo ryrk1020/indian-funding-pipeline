@@ -60,6 +60,30 @@ def test_sanitize_investor_string_items_normalized() -> None:
     ]
 
 
+@pytest.mark.parametrize(
+    ("label", "expected"),
+    [
+        (True, True),
+        (False, False),
+        (" true ", True),
+        ("FALSE", False),
+        ("Yes", True),
+        ("no", False),
+        ("1", True),
+        ("0", False),
+        (1, True),
+        (0, False),
+        (None, False),
+        ("unknown", False),
+        (2, False),
+        (["true"], False),
+    ],
+)
+def test_sanitize_investor_lead_requires_affirmative_label(label: object, expected: bool) -> None:
+    out = _sanitize_llm_payload({"investors": [{"name": "Atlas", "lead": label}]})
+    assert out["investors"][0]["lead"] is expected
+
+
 def test_sanitize_confidence_clamp() -> None:
     assert _sanitize_llm_payload({"confidence": 2.5})["confidence"] == 1.0
     assert _sanitize_llm_payload({"confidence": -0.3})["confidence"] == 0.0
@@ -93,6 +117,17 @@ async def test_enrich_parses_valid_response() -> None:
     assert r.amount_usd == 8_000_000
     assert r.confidence == pytest.approx(0.93)
     assert r.extraction_method == "llm"
+
+
+@pytest.mark.asyncio
+async def test_enrich_quoted_false_does_not_promote_duplicate_investor() -> None:
+    raw = (
+        '{"investors":["Atlas",{"name":"atlas","lead":"false"},'
+        '{"name":"Beacon","lead":"true"}]}'
+    )
+    enricher = _make_enricher_with_response(raw)
+    result = await enricher.enrich("Seed round", "Beacon led the round. Atlas participated.")
+    assert [(i.name, i.lead) for i in result.investors] == [("Atlas", False), ("Beacon", True)]
 
 
 @pytest.mark.asyncio
